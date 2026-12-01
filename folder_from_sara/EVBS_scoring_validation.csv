@@ -1,0 +1,46 @@
+check,passed,details
+half_up_rounding,True,"Four-place, integer, negative, and $1,000 tie cases."
+vehicle_value_caps,True,Both vehicle-value cap boundaries.
+vin_preservation,True,"9,839 VINs in original order."
+coverage_tables,True,Exactly four score coverages and sixteen prediction-cap combinations.
+all_models_verified,True,All model schemas and best-iteration inclusion sets verified.
+COMP_intervals,True,"801 inclusive, contiguous score intervals covering 0-999."
+COMP_mapping_boundaries,True,1602 endpoints/adjacent ticks.
+CAR_COMP_caps,True,Prediction range and both clipping boundaries.
+SUV_COMP_caps,True,Prediction range and both clipping boundaries.
+TRUCK_COMP_caps,True,Prediction range and both clipping boundaries.
+VAN_COMP_caps,True,Prediction range and both clipping boundaries.
+COMP_factor_formula,True,Both decimal-rounded multiplications match.
+COMP_score_completeness,True,Scores complete for eligible VINs; exceptions remain blank.
+COLL_intervals,True,"801 inclusive, contiguous score intervals covering 0-999."
+COLL_mapping_boundaries,True,1602 endpoints/adjacent ticks.
+CAR_COLL_caps,True,Prediction range and both clipping boundaries.
+SUV_COLL_caps,True,Prediction range and both clipping boundaries.
+TRUCK_COLL_caps,True,Prediction range and both clipping boundaries.
+VAN_COLL_caps,True,Prediction range and both clipping boundaries.
+COLL_factor_formula,True,Both decimal-rounded multiplications match.
+COLL_score_completeness,True,Scores complete for eligible VINs; exceptions remain blank.
+LIAB_intervals,True,"801 inclusive, contiguous score intervals covering 0-999."
+LIAB_mapping_boundaries,True,1602 endpoints/adjacent ticks.
+CAR_LIAB_caps,True,Prediction range and both clipping boundaries.
+SUV_LIAB_caps,True,Prediction range and both clipping boundaries.
+TRUCK_LIAB_caps,True,Prediction range and both clipping boundaries.
+VAN_LIAB_caps,True,Prediction range and both clipping boundaries.
+LIAB_factor_formula,True,Both decimal-rounded multiplications match.
+LIAB_score_completeness,True,Scores complete for eligible VINs; exceptions remain blank.
+PIP_intervals,True,"801 inclusive, contiguous score intervals covering 0-999."
+PIP_mapping_boundaries,True,1602 endpoints/adjacent ticks.
+CAR_PIP_caps,True,Prediction range and both clipping boundaries.
+SUV_PIP_caps,True,Prediction range and both clipping boundaries.
+TRUCK_PIP_caps,True,Prediction range and both clipping boundaries.
+VAN_PIP_caps,True,Prediction range and both clipping boundaries.
+PIP_factor_formula,True,Both decimal-rounded multiplications match.
+PIP_score_completeness,True,Scores complete for eligible VINs; exceptions remain blank.
+COMP_trace_model_inputs,True,"Every VIN has the exact coverage-model inputs, including unscored exceptions."
+COLL_trace_model_inputs,True,"Every VIN has the exact coverage-model inputs, including unscored exceptions."
+LIAB_trace_model_inputs,True,"Every VIN has the exact coverage-model inputs, including unscored exceptions."
+PIP_trace_model_inputs,True,"Every VIN has the exact coverage-model inputs, including unscored exceptions."
+developer_trace_vins_and_scores,True,"One row per VIN, unique trace columns, and exact final scores."
+vc_trace_original_columns,True,All 496 original vc input columns present.
+vh_trace_original_columns,True,All 175 original vh input columns present.
+dep_trace_original_columns,True,All 7 original dep input columns present.

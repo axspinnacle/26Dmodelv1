@@ -24,3 +24,10 @@ documentation/
 plots/
 *.md
 *.pdf
+templates/.DS_Store
+config/.DS_Store
+config/car_coll/.DS_Store
+config/car_coll/v1/.DS_Store
+config/car_liab/v1/.DS_Store
+config/templates/.DS_Store
+.DS_Store

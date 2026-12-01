@@ -1,0 +1,1681 @@
+Feature,Vehicle_Type,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+4 Wheel Steering,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+4 Wheel Steering,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+4 Wheel Steering,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+4 Wheel Steering,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+7 to 10 inch Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+7 to 10 inch Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+7 to 10 inch Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+7 to 10 inch Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Active Collision Avoidance System,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Active Collision Avoidance System,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Active Collision Avoidance System,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Active Collision Avoidance System,VAN,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Active Driving Assistance,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Active Driving Assistance,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Active Driving Assistance,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Active Driving Assistance,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Active Head Restraints,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Active Head Restraints,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Active Head Restraints,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Active Head Restraints,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Active Parking Assistance,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Active Parking Assistance,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Active Parking Assistance,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Active Parking Assistance,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Adaptive Cruise Control,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Adaptive Cruise Control,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Adaptive Cruise Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Adaptive Cruise Control,VAN,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Adaptive Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Adaptive Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adaptive Suspension,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adaptive Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Additional Storage,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Additional Storage,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Additional Storage,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Additional Storage,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Adjustable 3 Point Seatbelts,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable 3 Point Seatbelts,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable 3 Point Seatbelts,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable 3 Point Seatbelts,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable Pedals,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable Pedals,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable Pedals,TRUCK,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Adjustable Pedals,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Adjustable Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Adjustable Suspension,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Adjustable Suspension,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Adjustable Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Air Conditioning,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Air Conditioning,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Air Conditioning,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Air Conditioning,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Air Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Air Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Air Suspension,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Air Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Deactivation,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbag Deactivation,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbag Deactivation,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbag Deactivation,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbag Delete,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Delete,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Delete,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Delete,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Occupancy Sensor,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Occupancy Sensor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Occupancy Sensor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbag Occupancy Sensor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Airbags,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbags,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbags,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Airbags,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm Remote Control,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm Remote Control,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm Remote Control,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Alarm Remote Control,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm System,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm System,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm System,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Alarm System,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All Season Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+All Season Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+All Season Tires,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+All Season Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+All Terrain Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+All Terrain Tires,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All Terrain Tires,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+All Terrain Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Amazon Alexa,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Amazon Alexa,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Amazon Alexa,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Amazon Alexa,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Android Auto,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Android Auto,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Android Auto,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Android Auto,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antilock Brakes,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antilock Brakes,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antilock Brakes,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antilock Brakes,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antitheft Key,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antitheft Key,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antitheft Key,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Antitheft Key,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Apple Carplay,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Apple Carplay,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Apple Carplay,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Apple Carplay,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Assist Handle,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Assist Handle,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Assist Handle,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Assist Handle,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audible Forward Collision Warning,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Audible Forward Collision Warning,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Audible Forward Collision Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Audible Forward Collision Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Audio Remote Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio Remote Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio Remote Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio Remote Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio System Alarm,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio System Alarm,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio System Alarm,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio System Alarm,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio Touch Controls,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Touch Controls,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Touch Controls,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Touch Controls,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Audio Voice Controls,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Voice Controls,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Voice Controls,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Audio Voice Controls,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Dimming Rearview Mirror,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auto Dimming Rearview Mirror,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auto Dimming Rearview Mirror,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auto Dimming Rearview Mirror,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Dimming Side Mirrors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Dimming Side Mirrors,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auto Dimming Side Mirrors,TRUCK,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auto Dimming Side Mirrors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Hazard Flashers,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Hazard Flashers,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Hazard Flashers,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Hazard Flashers,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Start Stop,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Start Stop,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Start Stop,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auto Start Stop,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Climate Control,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic Climate Control,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic Climate Control,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic Climate Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Automatic Crash Notification,CAR,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Automatic Crash Notification,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic Crash Notification,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic Crash Notification,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Emergency Braking,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Automatic Emergency Braking,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Automatic Emergency Braking,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Automatic Emergency Braking,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Automatic Emergency Steering,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Emergency Steering,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+Automatic Emergency Steering,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Emergency Steering,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic High Beams,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Automatic High Beams,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Automatic High Beams,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Automatic High Beams,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Automatic Seatbelts,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Seatbelts,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Seatbelts,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Automatic Seatbelts,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Auxiliary Audio Input,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auxiliary Audio Input,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auxiliary Audio Input,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auxiliary Audio Input,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Backup Camera,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Backup Camera,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Backup Camera,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Backup Camera,VAN,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Battery Capacity 10 to 24 kWh,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 10 to 24 kWh,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 10 to 24 kWh,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 10 to 24 kWh,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 25 to 59 kWh,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 25 to 59 kWh,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 25 to 59 kWh,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 25 to 59 kWh,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 60 to 90 kWh,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 60 to 90 kWh,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 60 to 90 kWh,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity 60 to 90 kWh,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Over 90  kWh,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Over 90  kWh,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Over 90  kWh,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Over 90  kWh,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Under 10  kWh,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Under 10  kWh,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Battery Capacity Under 10  kWh,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Battery Capacity Under 10  kWh,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Camera,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Blind Spot Camera,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Camera,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Camera,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Mirror,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Mirror,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Mirror,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Mirror,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Blind Spot Warning,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Blind Spot Warning,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Blind Spot Warning,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Blind Spot Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Bluetooth Audio,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bluetooth Audio,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bluetooth Audio,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bluetooth Audio,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+BluRay Disc Player,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+BluRay Disc Player,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+BluRay Disc Player,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+BluRay Disc Player,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Body Side Reinforcements,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Body Side Reinforcements,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Body Side Reinforcements,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Body Side Reinforcements,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Breakaway Engine,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Breakaway Engine,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Breakaway Engine,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Breakaway Engine,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Brush Guard,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Brush Guard,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Brush Guard,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Brush Guard,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Bucket Front Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Front Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Front Seats,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Front Seats,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Bucket Rear Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Bucket Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Bucket Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Bucket Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Seats,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bucket Seats,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Camera,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Camera,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Camera,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Camera,VAN,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Camera Front,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Front,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Camera Front,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Front,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Side,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Side,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Camera Side,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Side,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Washer,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Washer,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Camera Washer,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Camera Washer,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Captains Chairs,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Captains Chairs,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Captains Chairs,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Captains Chairs,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cargo Cover,CAR,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Cargo Cover,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cargo Cover,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo Cover,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo Van,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo Van,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo Van,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo Van,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cargo View Camera,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo View Camera,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cargo View Camera,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cargo View Camera,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cassette Player,CAR,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cassette Player,SUV,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cassette Player,TRUCK,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cassette Player,VAN,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+CD Player,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1
+CD Player,SUV,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1
+CD Player,TRUCK,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1
+CD Player,VAN,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1
+Cellular Phone,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cellular Phone,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cellular Phone,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cellular Phone,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cellular Phone Integration,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Cellular Phone Integration,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Cellular Phone Integration,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Cellular Phone Integration,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Center Console,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Console,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Console,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Console,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Limited Slip Differential,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Center Limited Slip Differential,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Center Limited Slip Differential,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Limited Slip Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Center Locking Differential,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Center Locking Differential,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Center Locking Differential,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Center Locking Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Lockout Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Lockout Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Lockout Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Lockout Doors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Reminder,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Reminder,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Reminder,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Reminder,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Seat Anchors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Seat Anchors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Seat Anchors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Child Seat Anchors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Clearance Lights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Clearance Lights,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Clearance Lights,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Clearance Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Composite Wheels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Composite Wheels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Composite Wheels,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Composite Wheels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Convertible,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Convertible,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Convertible,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Convertible,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Brake Control,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Cornering Brake Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Brake Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Brake Control,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Cornering Lights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Lights,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Lights,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cornering Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crash Sensing Door Locks,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crash Sensing Door Locks,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crash Sensing Door Locks,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crash Sensing Door Locks,VAN,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Crash Sensors,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crash Sensors,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crash Sensors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Crash Sensors,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Crew Cab Pickup,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Cab Pickup,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Cab Pickup,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crew Cab Pickup,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Van,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Van,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Van,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crew Van,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cross Traffic Warning,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Cross Traffic Warning,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Cross Traffic Warning,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Cross Traffic Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Crosswind Stabilization,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crosswind Stabilization,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crosswind Stabilization,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crosswind Stabilization,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Cruise Control,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cruise Control,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cruise Control,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Cruise Control,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crumple Zones,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crumple Zones,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crumple Zones,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Crumple Zones,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Curtain Airbags,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Curtain Airbags,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Curtain Airbags,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Curtain Airbags,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Custom Bumpers,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Bumpers,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Bumpers,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Bumpers,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Paint,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Paint,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Paint,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Paint,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Wheels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Wheels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Wheels,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Custom Wheels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Customizable Instrumentation,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Customizable Instrumentation,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Customizable Instrumentation,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Customizable Instrumentation,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cutaway Van,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cutaway Van,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cutaway Van,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Cutaway Van,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dash Camera,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dash Camera,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dash Camera,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dash Camera,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Daytime Running Lights,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Daytime Running Lights LED,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights LED,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights LED,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Daytime Running Lights LED,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DC Fast Charger,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DC Fast Charger,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DC Fast Charger,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DC Fast Charger,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Digital Instrument Panel,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Digital Instrument Panel,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Digital Instrument Panel,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Digital Instrument Panel,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Door Locks Autolocking,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Door Locks Autolocking,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Door Locks Autolocking,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Door Locks Autolocking,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Driver Airbags,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Airbags,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Airbags,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Airbags,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Attention System,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Driver Attention System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Attention System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Attention System,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Driver Information System,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Information System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Information System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Driver Information System,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Front Airbags,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Front Airbags,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Front Airbags,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Front Airbags,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Rear Wheels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Rear Wheels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Rear Wheels,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Rear Wheels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Doors,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dual Side Mirrors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Mirrors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Mirrors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dual Side Mirrors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dump Bed,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dump Bed,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Dump Bed,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dump Bed,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DVD Player,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DVD Player,SUV,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1
+DVD Player,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+DVD Player,VAN,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1
+Dynamic Chassis Control,CAR,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Dynamic Chassis Control,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Dynamic Chassis Control,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Dynamic Chassis Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electric Vehicle,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electric Vehicle,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Electric Vehicle,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Electric Vehicle,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic 4WD Selector,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic 4WD Selector,SUV,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Electronic 4WD Selector,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Electronic 4WD Selector,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Braking System,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Braking System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Braking System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Braking System,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Stability Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Stability Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Stability Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Electronic Stability Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Emergency Braking Assist,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Emergency Braking Assist,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Emergency Braking Assist,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Emergency Braking Assist,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Extended Cab Pickup,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Cab Pickup,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Cab Pickup,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extended Cab Pickup,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Range Fuel Tank,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Range Fuel Tank,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Range Fuel Tank,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extended Range Fuel Tank,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extended Sunroof,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Sunroof,SUV,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Extended Sunroof,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Sunroof,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Van,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Van,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Van,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Van,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extended Wheel Base,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Wheel Base,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extended Wheel Base,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extended Wheel Base,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Exterior Entry Lights,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Exterior Entry Lights,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Exterior Entry Lights,TRUCK,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Exterior Entry Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extra Load Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extra Load Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Extra Load Tires,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Extra Load Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+FM Radio,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FM Radio,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FM Radio,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+FM Radio,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fog Lights,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fog Lights,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fog Lights,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fog Lights,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Fog Lights Rear,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Fog Lights Rear,SUV,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Fog Lights Rear,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Fog Lights Rear,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Folding Front Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Folding Front Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Front Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Folding Front Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Folding Rear Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Rear Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Rear Seats,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Rear Seats,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Side Mirrors,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Side Mirrors,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Side Mirrors,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Folding Side Mirrors,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Following Distance Indicator,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Following Distance Indicator,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Following Distance Indicator,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Following Distance Indicator,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Forward Automatic Emergency Braking,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Forward Automatic Emergency Braking,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Forward Automatic Emergency Braking,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Forward Automatic Emergency Braking,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Forward Collision Warning,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Forward Collision Warning,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Forward Collision Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Forward Collision Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Front Cross Traffic Warning,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Cross Traffic Warning,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Cross Traffic Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Cross Traffic Warning,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Disc Brakes,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Disc Brakes,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Disc Brakes,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Disc Brakes,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Limited Slip Differential,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Limited Slip Differential,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Limited Slip Differential,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Limited Slip Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Locking Differential,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Locking Differential,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Front Locking Differential,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Locking Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Parking Sensors,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Front Parking Sensors,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Front Parking Sensors,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Front Parking Sensors,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Front Seats Active Bolster,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Seats Active Bolster,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Seats Active Bolster,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Seats Active Bolster,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Front Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Fuel Information Display,CAR,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fuel Information Display,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fuel Information Display,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Fuel Information Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Glass Breakage Sensor,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Breakage Sensor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Breakage Sensor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Breakage Sensor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Roof,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Roof,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Roof,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Glass Roof,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphic Equalizer,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphic Equalizer,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphic Equalizer,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphic Equalizer,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphics,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphics,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphics,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Graphics,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Grille Guard,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Grille Guard,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Grille Guard,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Grille Guard,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ground Effects,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ground Effects,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ground Effects,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ground Effects,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hands Free Phone,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Hands Free Phone,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Hands Free Phone,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Hands Free Phone,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hard Drive,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hard Drive,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hard Drive,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hard Drive,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hardtop,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hardtop,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hardtop,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Hardtop,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+HD Radio,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+HD Radio,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+HD Radio,TRUCK,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+HD Radio,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlight Cleaners,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlight Cleaners,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlight Cleaners,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlight Cleaners,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Adaptive,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Adaptive,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Adaptive,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Adaptive,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Auto Leveling,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Auto Leveling,SUV,1,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+Headlights Auto Leveling,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Auto Leveling,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Auto On Off,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Headlights Auto On Off,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Headlights Auto On Off,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Headlights Auto On Off,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Headlights HID,CAR,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights HID,SUV,1,1,1,1,0,0,0,0,0,0,0,0,1,1,1,1
+Headlights HID,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights HID,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Laser,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Laser,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Laser,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Laser,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights LED,CAR,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Headlights LED,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Headlights LED,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Headlights LED,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Leveling,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Leveling,SUV,1,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1
+Headlights Leveling,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Leveling,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Wiper Activated,CAR,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Headlights Wiper Activated,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Headlights Wiper Activated,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headlights Wiper Activated,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,1,1
+Headphone Jacks,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphone Jacks,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphone Jacks,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphone Jacks,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphones Wireless,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphones Wireless,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphones Wireless,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Headphones Wireless,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heads Up Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heads Up Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heads Up Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heads Up Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Front Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Front Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Front Seats,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Front Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Rear Seats,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Heated Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Seats,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Side Mirrors,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Side Mirrors,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Side Mirrors,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Side Mirrors,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Heated Steering Wheel,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Steering Wheel,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Steering Wheel,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heated Steering Wheel,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Washer Jets,CAR,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Washer Jets,SUV,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Washer Jets,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heated Washer Jets,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Battery,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Battery,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Battery,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Battery,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Cooling System,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Cooling System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Cooling System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Cooling System,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Heavy Duty Suspension,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Heavy Duty Suspension,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Height Adjustable Driver Seat,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Height Adjustable Driver Seat,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Height Adjustable Driver Seat,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Height Adjustable Driver Seat,VAN,1,1,1,0,0,0,1,1,1,1,1,1,1,1,1,1
+Height Adjustable Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Height Adjustable Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Height Adjustable Suspension,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Height Adjustable Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Power Audio,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Power Audio,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Power Audio,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Power Audio,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Speed Rated Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Speed Rated Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Speed Rated Tires,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+High Speed Rated Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hill Ascent Assist,CAR,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Hill Ascent Assist,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hill Ascent Assist,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hill Ascent Assist,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Hill Descent Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hill Descent Control,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hill Descent Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Hill Descent Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hood Buckling Creases,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hood Buckling Creases,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hood Buckling Creases,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Hood Buckling Creases,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Impact Absorbing Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Impact Absorbing Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Impact Absorbing Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Impact Absorbing Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Incomplete Chassis,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Incomplete Chassis,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Incomplete Chassis,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Incomplete Chassis,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Inflatable Seatbelts,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Inflatable Seatbelts,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Inflatable Seatbelts,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Inflatable Seatbelts,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Gesture Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Gesture Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Gesture Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Gesture Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Screen 7 to 10 in,CAR,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Infotainment Screen 7 to 10 in,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Infotainment Screen 7 to 10 in,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Infotainment Screen 7 to 10 in,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Screen Over 10 in,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+Infotainment Screen Over 10 in,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Infotainment Screen Over 10 in,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Infotainment Screen Over 10 in,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Infotainment Screen Under 7 in,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1
+Infotainment Screen Under 7 in,SUV,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1
+Infotainment Screen Under 7 in,TRUCK,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Infotainment Screen Under 7 in,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display 10 to 15 inch,CAR,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Instrumentation Display 10 to 15 inch,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Instrumentation Display 10 to 15 inch,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display 10 to 15 inch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display 7 to 10 inch,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display 7 to 10 inch,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display 7 to 10 inch,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display 7 to 10 inch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Over 15 inch,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Over 15 inch,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Over 15 inch,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Over 15 inch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Under 7 inch,CAR,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display Under 7 inch,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Instrumentation Display Under 7 inch,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Instrumentation Display Under 7 inch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Integrated Child Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Integrated Child Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Integrated Child Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Integrated Child Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Integrated WiFi,CAR,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Integrated WiFi,SUV,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Integrated WiFi,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Integrated WiFi,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Interior Lights Automatic,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Interior Lights Automatic,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Interior Lights Automatic,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Interior Lights Automatic,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Internet Radio,CAR,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Internet Radio,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Internet Radio,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Internet Radio,VAN,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Intrusion Sensor,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Intrusion Sensor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Intrusion Sensor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Intrusion Sensor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+iPod Audio Input,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+iPod Audio Input,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+iPod Audio Input,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+iPod Audio Input,VAN,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Jumpseats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Jumpseats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Jumpseats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Jumpseats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Keyless Entry,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry Remote,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry Remote,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry Remote,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Keyless Entry Remote,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Kit Car,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Kit Car,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Kit Car,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Kit Car,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Knee Airbags,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Knee Airbags,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Knee Airbags,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Knee Airbags,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Lane Departure Warning,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Lane Departure Warning,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Lane Departure Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Lane Departure Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Lane Keeping Assistance,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Lane Keeping Assistance,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Lane Keeping Assistance,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Lane Keeping Assistance,VAN,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Limited Slip Differential,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Limited Slip Differential,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Limited Slip Differential,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Limited Slip Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Locking Seatbelts,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Locking Seatbelts,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Locking Seatbelts,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Locking Seatbelts,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Low Emissions Vehicle,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Emissions Vehicle,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Emissions Vehicle,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Emissions Vehicle,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Profile Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Profile Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Profile Tires,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Low Profile Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Memorized Driver Settings,CAR,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Memorized Driver Settings,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Memorized Driver Settings,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Memorized Driver Settings,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Memorized Seat Settings,CAR,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Memorized Seat Settings,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Memorized Seat Settings,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Memorized Seat Settings,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Memory Card Input,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Memory Card Input,SUV,1,1,1,0,0,0,0,0,1,1,1,1,1,1,1,1
+Memory Card Input,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+Memory Card Input,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Metallic Paint,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Metallic Paint,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Metallic Paint,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Metallic Paint,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Midmount Brake Light,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Midmount Brake Light,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Midmount Brake Light,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Midmount Brake Light,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Mild Hybrid,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Mild Hybrid,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Mild Hybrid,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Mild Hybrid,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Motorhome,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Motorhome,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Motorhome,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Motorhome,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+MP3 Disc Player,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1
+MP3 Disc Player,SUV,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1
+MP3 Disc Player,TRUCK,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1
+MP3 Disc Player,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multi Disc Player,CAR,1,1,1,1,0,0,0,0,0,0,1,1,1,1,1,1
+Multi Disc Player,SUV,1,1,1,1,0,0,0,0,0,0,1,1,1,1,1,1
+Multi Disc Player,TRUCK,1,1,1,0,0,0,0,0,0,0,1,1,1,1,1,1
+Multi Disc Player,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multifunction Display,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Display,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Display,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multifunction Infotainment System,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Infotainment System,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Infotainment System,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Infotainment System,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Multifunction Remote,CAR,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Remote,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Remote,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Remote,VAN,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Multifunction Steering Wheel,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Steering Wheel,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Steering Wheel,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multifunction Steering Wheel,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Multimode Gauges,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multimode Gauges,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multimode Gauges,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multimode Gauges,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multiple Infotainment Displays,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multiple Infotainment Displays,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multiple Infotainment Displays,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multiple Infotainment Displays,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Multizone Climate Control,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multizone Climate Control,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multizone Climate Control,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Multizone Climate Control,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Navigation,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Navigation,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Navigation,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Navigation,VAN,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Navigation Touchscreen,CAR,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Navigation Touchscreen,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Navigation Touchscreen,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Navigation Touchscreen,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Night Vision,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Night Vision,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Night Vision,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Night Vision,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Lights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Lights,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Lights,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Off Road Suspension,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Off Road Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Oil Cooler,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Oil Cooler,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Oil Cooler,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Oil Cooler,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Onboard Charger,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Onboard Charger,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+Onboard Charger,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Onboard Charger,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+One Touch Power Windows,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+One Touch Power Windows,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+One Touch Power Windows,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+One Touch Power Windows,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Outside Spare Tire Mount,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Outside Spare Tire Mount,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Outside Spare Tire Mount,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Outside Spare Tire Mount,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Over 10 in Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Over 10 in Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Over 10 in Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Over 10 in Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Overhead Console,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Overhead Console,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Overhead Console,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Overhead Console,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Paddle Shifters,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Paddle Shifters,SUV,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Paddle Shifters,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Paddle Shifters,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Panic Button,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Panic Button,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Panic Button,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Panic Button,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Collision Warning,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Collision Warning,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Collision Warning,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Collision Warning,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Sensors,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Sensors,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Sensors,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parking Sensors,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Passenger Van,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Passenger Van,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Passenger Van,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Passenger Van,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Passive Collision Avoidance System,CAR,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Passive Collision Avoidance System,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Passive Collision Avoidance System,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Passive Collision Avoidance System,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Pearlescent Paint,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pearlescent Paint,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pearlescent Paint,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pearlescent Paint,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pedestrian Detection,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Pedestrian Detection,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Pedestrian Detection,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Pedestrian Detection,VAN,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Performance Brakes,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Performance Brakes,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Performance Brakes,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Performance Brakes,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Perimeter Sensor,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Perimeter Sensor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Perimeter Sensor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Perimeter Sensor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Cap,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Cap,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Cap,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pickup Bed Cap,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Delete,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Delete,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pickup Bed Delete,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pickup Bed Delete,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Police Vehicle Prep,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Police Vehicle Prep,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Police Vehicle Prep,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Police Vehicle Prep,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Post Crash Fuel Cutoff,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Post Crash Fuel Cutoff,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Post Crash Fuel Cutoff,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Post Crash Fuel Cutoff,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Antenna,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Antenna,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Antenna,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Antenna,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Door Locks,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Door Locks,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Door Locks,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Door Locks,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Door Locks Antilockout,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Power Door Locks Antilockout,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Power Door Locks Antilockout,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Power Door Locks Antilockout,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Doors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Driver Seat,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Driver Seat,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Driver Seat,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Driver Seat,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Power Folding Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Folding Rear Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Power Folding Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Folding Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Folding Side Mirrors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Folding Side Mirrors,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Folding Side Mirrors,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Folding Side Mirrors,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Power Front Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Front Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Front Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Front Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Liftgate,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate Window,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate Window,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate Window,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Liftgate Window,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Passenger Seat,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Passenger Seat,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Passenger Seat,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Passenger Seat,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Rear Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Power Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Seats,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Seats,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Power Side Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Side Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Side Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Side Doors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sliding Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sliding Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sliding Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sliding Doors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sunroof,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Sunroof,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Sunroof,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Sunroof,VAN, ,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Tailgate,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Tailgate,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Tailgate,TRUCK,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Power Tailgate,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Power Windows,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Windows,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Windows,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Power Windows,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Precollision System,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Precollision System,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Precollision System,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Precollision System,VAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Premium Audio,CAR,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Premium Audio,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Premium Audio,TRUCK,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Premium Audio,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Paint,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Paint,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Paint,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Paint,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Wheels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Wheels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Premium Wheels,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Premium Wheels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Programmable Key,CAR,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Programmable Key,SUV,1,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1
+Programmable Key,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Programmable Key,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Pushbutton Start,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pushbutton Start,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Pushbutton Start,TRUCK,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Pushbutton Start,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Radio Data System,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Radio Data System,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Radio Data System,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Radio Data System,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Range 100 to 199 Miles,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 100 to 199 Miles,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 100 to 199 Miles,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 100 to 199 Miles,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 200 to 299 Miles,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 200 to 299 Miles,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 200 to 299 Miles,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range 200 to 299 Miles,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Over 300 Miles,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Over 300 Miles,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Over 300 Miles,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Over 300 Miles,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Under 100 Miles,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Under 100 Miles,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Under 100 Miles,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Range Under 100 Miles,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Real Time Traffic,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Real Time Traffic,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Real Time Traffic,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Real Time Traffic,VAN,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Rear 3 Point Seatbelts,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear 3 Point Seatbelts,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear 3 Point Seatbelts,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear 3 Point Seatbelts,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Air Conditioning,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Air Conditioning,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Air Conditioning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Air Conditioning,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Airbags,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Airbags,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Airbags,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Airbags,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Rear Audio Controls,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Audio Controls,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Audio Controls,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Audio Controls,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Climate Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Climate Control,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Climate Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Climate Control,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Console,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Console,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Console,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Console,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Cross Traffic Warning,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Rear Cross Traffic Warning,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Rear Cross Traffic Warning,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Rear Cross Traffic Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Rear Disc Brakes,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Disc Brakes,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Disc Brakes,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Disc Brakes,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Drive Motor,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Drive Motor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Drive Motor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Drive Motor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Headrests,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Headrests,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Headrests,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Headrests,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Heater,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Heater,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Heater,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Heater,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Limited Slip Differential,CAR,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Rear Limited Slip Differential,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Rear Limited Slip Differential,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Limited Slip Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Rear Locking Differential,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Locking Differential,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Locking Differential,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Rear Locking Differential,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Parking Sensors,CAR,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Parking Sensors,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Parking Sensors,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Parking Sensors,VAN,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Spoiler,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Spoiler,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Spoiler,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Spoiler,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Sunroof,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Sunroof,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Sunroof,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Sunroof,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Vents,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Vents,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Vents,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Rear Vents,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Window Defogger,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Window Defogger,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Window Defogger,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Rear Window Defogger,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Rear Wiper,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Wiper,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Wiper,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Wiper,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Wiper Automatic,CAR,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Rear Wiper Automatic,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Wiper Automatic,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Wiper Automatic,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Wipers Intermittent,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Wipers Intermittent,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Rear Wipers Intermittent,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rear Wipers Intermittent,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Driver Seat,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Driver Seat,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Driver Seat,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Driver Seat,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Reclining Front Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Front Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Front Seats,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Reclining Front Seats,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Remote Engine Start,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Engine Start,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Engine Start,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Engine Start,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Installed CD Player,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Installed CD Player,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Installed CD Player,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Installed CD Player,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Lock App,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Lock App,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Lock App,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Lock App,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Parking Assistance,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Parking Assistance,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Parking Assistance,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Parking Assistance,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Power Windows,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remote Power Windows,SUV,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Power Windows,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Power Windows,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Sunroof Control,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Remote Sunroof Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Sunroof Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Sunroof Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Trunk Release,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remote Trunk Release,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Remote Trunk Release,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Remote Trunk Release,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Removable Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Rear Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Roof Panels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Roof Panels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Roof Panels,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Removable Roof Panels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Automatic Emergency Braking,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+Reverse Automatic Emergency Braking,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Reverse Automatic Emergency Braking,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Reverse Automatic Emergency Braking,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Collision Warning,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Collision Warning,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Collision Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Collision Warning,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Reverse Mirror Tilt,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Reverse Mirror Tilt,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Reverse Mirror Tilt,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Reverse Mirror Tilt,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Right Hand Drive,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Right Hand Drive,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Right Hand Drive,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Right Hand Drive,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rolling Code Security,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rolling Code Security,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rolling Code Security,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Rolling Code Security,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Run Flat Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Run Flat Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Run Flat Tires,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Run Flat Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Running Boards,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Running Boards,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0
+Running Boards,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Running Boards,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Satellite Aided Transmission,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Aided Transmission,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Aided Transmission,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Aided Transmission,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Radio,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Satellite Radio,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Satellite Radio,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Satellite Radio,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Satellite Radio Prep,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Radio Prep,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Radio Prep,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Satellite Radio Prep,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Seatbelt Force Limiter,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Force Limiter,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Force Limiter,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Force Limiter,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Seatbelt Pretensioners,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Pretensioners,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Pretensioners,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seatbelt Pretensioners,VAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Seats Massaging,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Seats Massaging,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Seats Massaging,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Seats Massaging,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Security Approach Lights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Security Approach Lights,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Security Approach Lights,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Security Approach Lights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Self Leveling Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Self Leveling Suspension,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Self Leveling Suspension,TRUCK,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Self Leveling Suspension,VAN,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Semiautomatic Parking System,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Semiautomatic Parking System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Semiautomatic Parking System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Semiautomatic Parking System,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sensor Activated Trunk or Hatch,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sensor Activated Trunk or Hatch,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sensor Activated Trunk or Hatch,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sensor Activated Trunk or Hatch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Separate Rear Audio,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Separate Rear Audio,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Separate Rear Audio,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Separate Rear Audio,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Short Wheel Base,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Short Wheel Base,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Short Wheel Base,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Short Wheel Base,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Shuttle Bus Prep,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Shuttle Bus Prep,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Shuttle Bus Prep,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Shuttle Bus Prep,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Access Door,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Access Door,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Access Door,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Access Door,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Airbags,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Side Airbags,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Side Airbags,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Side Airbags,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Side Mirror Turn Signals,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Mirror Turn Signals,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Mirror Turn Signals,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Mirror Turn Signals,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Window Defogger,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Window Defogger,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Window Defogger,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Side Window Defogger,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Skid Plates,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Skid Plates,SUV,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+Skid Plates,TRUCK,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Skid Plates,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Rear Window,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Rear Window,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Rear Window,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sliding Rear Window,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Side Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Side Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Side Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sliding Side Doors,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Smart Device Apps,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Smart Device Apps,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Smart Device Apps,TRUCK,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Smart Device Apps,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+SMS Messaging,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMS Messaging,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMS Messaging,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMS Messaging,VAN,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMS Messaging Voice,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+SMS Messaging Voice,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+SMS Messaging Voice,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SMS Messaging Voice,VAN,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Softtop,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Softtop,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0
+Softtop,TRUCK,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Softtop,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Spare Wheel Cover,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Spare Wheel Cover,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Spare Wheel Cover,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Spare Wheel Cover,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 10 or more,CAR,0,0,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Speakers 10 or more,SUV,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 10 or more,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 10 or more,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 2 to 5,CAR,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1
+Speakers 2 to 5,SUV,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 2 to 5,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 2 to 5,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speakers 6 to 9,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Speakers 6 to 9,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Speakers 6 to 9,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Speakers 6 to 9,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Speed Sensitive Volume,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speed Sensitive Volume,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speed Sensitive Volume,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Speed Sensitive Volume,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Split Folding Rear Seats,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Split Folding Rear Seats,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Split Folding Rear Seats,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Split Folding Rear Seats,VAN,1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1
+Sport Suspension,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sport Suspension,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sport Suspension,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sport Suspension,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Steering Wheel Telescopic,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Telescopic,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Telescopic,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Steering Wheel Telescopic,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Tilt,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Tilt,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Tilt,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Steering Wheel Tilt,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Stripped Chassis,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Stripped Chassis,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Stripped Chassis,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Stripped Chassis,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Subwoofer,CAR,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0
+Subwoofer,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Subwoofer,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Subwoofer,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sunroof,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sunroof,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Sunroof,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Sunroof,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Surround Sound,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Surround Sound,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Surround Sound,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Surround Sound,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Surround View Camera,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Surround View Camera,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Surround View Camera,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Surround View Camera,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tactile Forward Collision Warning,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tactile Forward Collision Warning,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tactile Forward Collision Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tactile Forward Collision Warning,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taillights Adaptive,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taillights Adaptive,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taillights Adaptive,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taillights Adaptive,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taillights LED,CAR,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Taillights LED,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Taillights LED,TRUCK,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
+Taillights LED,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taxi Prep,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taxi Prep,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taxi Prep,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Taxi Prep,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Thermometer,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Thermometer,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Thermometer,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Thermometer,VAN,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Tinted Headlights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Headlights,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Headlights,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Headlights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Taillights,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Taillights,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Taillights,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Taillights,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Windows,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tinted Windows,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tinted Windows,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tinted Windows,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tire Pressure Monitoring,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tire Pressure Monitoring,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tire Pressure Monitoring,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tire Pressure Monitoring,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tonneau Cover,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tonneau Cover,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tonneau Cover,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tonneau Cover,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Touch Screen,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Screen,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Screen,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Screen,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Touch Sensitive Controls,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Sensitive Controls,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Sensitive Controls,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Touch Sensitive Controls,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Tow Hooks,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tow Hooks,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tow Hooks,TRUCK,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Tow Hooks,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tow Mode,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tow Mode,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tow Mode,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Tow Mode,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Mirror,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Mirror,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Mirror,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Towing Mirror,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Sensor,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Sensor,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Sensor,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Towing Sensor,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Traffic Sign Recognition,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Traffic Sign Recognition,SUV,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Traffic Sign Recognition,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Traffic Sign Recognition,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Assist,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Assist,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Assist,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Trailer Assist,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Trailer Assistance,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Assistance,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Assistance,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Trailer Assistance,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Trailer Brake Controller,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Brake Controller,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Brake Controller,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Brake Controller,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch,VAN,1,1,1,1,1,1,0,0,0,0,0,0,1,1,1,1
+Trailer Hitch Class III,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class III,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class III,TRUCK,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Trailer Hitch Class III,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class IV,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class IV,SUV,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch Class IV,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch Class IV,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class V,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class V,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class V,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Class V,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Receiver,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Hitch Receiver,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch Receiver,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Hitch Receiver,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Stability Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Stability Control,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Stability Control,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Trailer Stability Control,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Trailer Tire Pressure Monitoring,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Tire Pressure Monitoring,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trailer Tire Pressure Monitoring,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0
+Trailer Tire Pressure Monitoring,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Transmission Cooler,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Transmission Cooler,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Transmission Cooler,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Transmission Cooler,VAN,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Trip Computer,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trip Computer,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trip Computer,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Trip Computer,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Turn Signal OneTouch,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Turn Signal OneTouch,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Turn Signal OneTouch,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Turn Signal OneTouch,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+TV Antenna,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+TV Antenna,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+TV Antenna,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+TV Antenna,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Under 7 in Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Under 7 in Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Under 7 in Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Under 7 in Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+USB Audio Input,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+USB Audio Input,SUV,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+USB Audio Input,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+USB Audio Input,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Variable Power Steering,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Variable Power Steering,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Variable Power Steering,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Variable Power Steering,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Vehicle Immobilizer,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Vehicle Immobilizer,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Vehicle Immobilizer,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Vehicle Immobilizer,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Vehicle Integrated Apps,CAR,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Vehicle Integrated Apps,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Vehicle Integrated Apps,TRUCK,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Vehicle Integrated Apps,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Ventilated Front Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Ventilated Front Seats,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Ventilated Front Seats,TRUCK,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Ventilated Front Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ventilated Rear Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ventilated Rear Seats,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ventilated Rear Seats,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ventilated Rear Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Ventilated Seats,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Ventilated Seats,SUV,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Ventilated Seats,TRUCK,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+Ventilated Seats,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Very Low Profile Tires,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Very Low Profile Tires,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Very Low Profile Tires,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Very Low Profile Tires,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Display,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Display,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Display,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Display,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Remote Control,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Remote Control,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Remote Control,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video Remote Control,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video System,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video System,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video System,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Video System,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Visual Forward Collision Warning,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Visual Forward Collision Warning,SUV,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+Visual Forward Collision Warning,TRUCK,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Visual Forward Collision Warning,VAN,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Voice Controls,CAR,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Voice Controls,SUV,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Voice Controls,TRUCK,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Voice Controls,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Voice Messaging,CAR,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+Voice Messaging,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Voice Messaging,TRUCK,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Voice Messaging,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheel Covers,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wheel Covers,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheel Covers,TRUCK,1,1,0,0,0,1,1,1,1,1,1,1,1,1,1,1
+Wheel Covers,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wheel Locks,CAR,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+Wheel Locks,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheel Locks,TRUCK,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1
+Wheel Locks,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Accessible,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Accessible,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Accessible,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Accessible,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Lift,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Lift,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Lift,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Lift,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Ramp,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Ramp,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Ramp,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wheelchair Ramp,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wide Tires and Wheels,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wide Tires and Wheels,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wide Tires and Wheels,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wide Tires and Wheels,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+WiFi Hotspot,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+WiFi Hotspot,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+WiFi Hotspot,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+WiFi Hotspot,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windows Lockout,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windows Lockout,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windows Lockout,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windows Lockout,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windshield Heated,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windshield Heated,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windshield Heated,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Windshield Heated,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wing Doors,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wing Doors,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wing Doors,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wing Doors,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Automatic,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Automatic,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Automatic,TRUCK,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Wipers Automatic,VAN,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Wipers Heated,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Heated,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Heated,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Heated,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Intermittent,CAR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Intermittent,SUV,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Intermittent,TRUCK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Intermittent,VAN,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Wipers Speed Sensitive,CAR,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+Wipers Speed Sensitive,SUV,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+Wipers Speed Sensitive,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wipers Speed Sensitive,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wire Wheel Covers,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wire Wheel Covers,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wire Wheel Covers,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wire Wheel Covers,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wristband Vehicle Access,CAR,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wristband Vehicle Access,SUV,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wristband Vehicle Access,TRUCK,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Wristband Vehicle Access,VAN,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1

@@ -1,0 +1,801 @@
+BSST,STATE,geo_pop_density_ntile_state_default
+Basic Economy Car,AK,53.0
+Basic Economy Car,AL,29.0
+Basic Economy Car,AR,30.0
+Basic Economy Car,AZ,68.0
+Basic Economy Car,CA,67.0
+Basic Economy Car,CO,59.0
+Basic Economy Car,CT,48.0
+Basic Economy Car,DE,42.0
+Basic Economy Car,FL,53.0
+Basic Economy Car,GA,41.0
+Basic Economy Car,HI,60.0
+Basic Economy Car,IA,33.0
+Basic Economy Car,ID,36.0
+Basic Economy Car,IL,54.0
+Basic Economy Car,IN,41.0
+Basic Economy Car,KS,37.0
+Basic Economy Car,KY,31.0
+Basic Economy Car,LA,41.0
+Basic Economy Car,MA,50.0
+Basic Economy Car,MD,47.0
+Basic Economy Car,ME,27.0
+Basic Economy Car,MI,44.0
+Basic Economy Car,MN,50.0
+Basic Economy Car,MO,42.0
+Basic Economy Car,MS,32.0
+Basic Economy Car,MT,39.0
+Basic Economy Car,NC,34.0
+Basic Economy Car,ND,24.0
+Basic Economy Car,NE,50.0
+Basic Economy Car,NH,36.0
+Basic Economy Car,NJ,62.0
+Basic Economy Car,NM,37.0
+Basic Economy Car,NV,59.0
+Basic Economy Car,NY,52.0
+Basic Economy Car,OH,44.0
+Basic Economy Car,OK,46.0
+Basic Economy Car,OR,46.0
+Basic Economy Car,PA,43.0
+Basic Economy Car,RI,50.0
+Basic Economy Car,SC,31.0
+Basic Economy Car,SD,29.0
+Basic Economy Car,TN,36.0
+Basic Economy Car,TX,55.0
+Basic Economy Car,UT,53.0
+Basic Economy Car,VA,44.0
+Basic Economy Car,VT,29.0
+Basic Economy Car,WA,58.0
+Basic Economy Car,WI,39.0
+Basic Economy Car,WV,29.0
+Basic Economy Car,WY,25.0
+Entry Level Car,AK,52.0
+Entry Level Car,AL,30.0
+Entry Level Car,AR,30.0
+Entry Level Car,AZ,66.0
+Entry Level Car,CA,65.0
+Entry Level Car,CO,59.0
+Entry Level Car,CT,47.0
+Entry Level Car,DE,41.0
+Entry Level Car,FL,53.0
+Entry Level Car,GA,40.0
+Entry Level Car,HI,61.0
+Entry Level Car,IA,36.0
+Entry Level Car,ID,36.0
+Entry Level Car,IL,56.0
+Entry Level Car,IN,41.0
+Entry Level Car,KS,37.0
+Entry Level Car,KY,33.0
+Entry Level Car,LA,42.0
+Entry Level Car,MA,50.0
+Entry Level Car,MD,47.0
+Entry Level Car,ME,26.0
+Entry Level Car,MI,44.0
+Entry Level Car,MN,50.0
+Entry Level Car,MO,43.0
+Entry Level Car,MS,32.0
+Entry Level Car,MT,42.0
+Entry Level Car,NC,34.0
+Entry Level Car,ND,26.0
+Entry Level Car,NE,49.0
+Entry Level Car,NH,33.0
+Entry Level Car,NJ,61.0
+Entry Level Car,NM,37.0
+Entry Level Car,NV,60.0
+Entry Level Car,NY,52.0
+Entry Level Car,OH,42.0
+Entry Level Car,OK,46.0
+Entry Level Car,OR,46.0
+Entry Level Car,PA,43.0
+Entry Level Car,RI,49.0
+Entry Level Car,SC,31.0
+Entry Level Car,SD,30.0
+Entry Level Car,TN,37.0
+Entry Level Car,TX,54.0
+Entry Level Car,UT,52.0
+Entry Level Car,VA,42.0
+Entry Level Car,VT,28.0
+Entry Level Car,WA,56.0
+Entry Level Car,WI,42.0
+Entry Level Car,WV,28.0
+Entry Level Car,WY,27.0
+Prestige Luxury Car,AK,38.0
+Prestige Luxury Car,AL,32.0
+Prestige Luxury Car,AR,35.0
+Prestige Luxury Car,AZ,34.0
+Prestige Luxury Car,CA,61.0
+Prestige Luxury Car,CO,54.0
+Prestige Luxury Car,CT,46.0
+Prestige Luxury Car,DE,43.0
+Prestige Luxury Car,FL,60.0
+Prestige Luxury Car,GA,37.0
+Prestige Luxury Car,HI,56.0
+Prestige Luxury Car,IA,38.0
+Prestige Luxury Car,ID,35.0
+Prestige Luxury Car,IL,54.0
+Prestige Luxury Car,IN,37.0
+Prestige Luxury Car,KS,42.0
+Prestige Luxury Car,KY,42.0
+Prestige Luxury Car,LA,49.0
+Prestige Luxury Car,MA,36.0
+Prestige Luxury Car,MD,37.0
+Prestige Luxury Car,ME,44.0
+Prestige Luxury Car,MI,42.0
+Prestige Luxury Car,MN,45.0
+Prestige Luxury Car,MO,32.0
+Prestige Luxury Car,MS,38.0
+Prestige Luxury Car,MT,50.0
+Prestige Luxury Car,NC,34.0
+Prestige Luxury Car,ND,42.0
+Prestige Luxury Car,NE,36.0
+Prestige Luxury Car,NH,44.0
+Prestige Luxury Car,NJ,48.0
+Prestige Luxury Car,NM,48.0
+Prestige Luxury Car,NV,52.0
+Prestige Luxury Car,NY,50.0
+Prestige Luxury Car,OH,41.0
+Prestige Luxury Car,OK,38.0
+Prestige Luxury Car,OR,40.0
+Prestige Luxury Car,PA,41.0
+Prestige Luxury Car,RI,35.0
+Prestige Luxury Car,SC,39.0
+Prestige Luxury Car,SD,35.0
+Prestige Luxury Car,TN,29.0
+Prestige Luxury Car,TX,47.0
+Prestige Luxury Car,UT,41.0
+Prestige Luxury Car,VA,41.0
+Prestige Luxury Car,VT,45.0
+Prestige Luxury Car,WA,50.0
+Prestige Luxury Car,WI,43.0
+Prestige Luxury Car,WV,44.0
+Prestige Luxury Car,WY,30.0
+Prestige Sporty Car,AK,47.0
+Prestige Sporty Car,AL,26.0
+Prestige Sporty Car,AR,35.0
+Prestige Sporty Car,AZ,53.0
+Prestige Sporty Car,CA,67.0
+Prestige Sporty Car,CO,57.0
+Prestige Sporty Car,CT,43.0
+Prestige Sporty Car,DE,45.0
+Prestige Sporty Car,FL,55.0
+Prestige Sporty Car,GA,37.0
+Prestige Sporty Car,HI,56.0
+Prestige Sporty Car,IA,30.0
+Prestige Sporty Car,ID,35.0
+Prestige Sporty Car,IL,57.0
+Prestige Sporty Car,IN,37.0
+Prestige Sporty Car,KS,42.0
+Prestige Sporty Car,KY,32.0
+Prestige Sporty Car,LA,38.0
+Prestige Sporty Car,MA,45.0
+Prestige Sporty Car,MD,41.0
+Prestige Sporty Car,ME,25.0
+Prestige Sporty Car,MI,44.0
+Prestige Sporty Car,MN,47.0
+Prestige Sporty Car,MO,42.0
+Prestige Sporty Car,MS,30.0
+Prestige Sporty Car,MT,48.0
+Prestige Sporty Car,NC,32.0
+Prestige Sporty Car,ND,25.0
+Prestige Sporty Car,NE,41.0
+Prestige Sporty Car,NH,35.0
+Prestige Sporty Car,NJ,56.0
+Prestige Sporty Car,NM,35.0
+Prestige Sporty Car,NV,50.0
+Prestige Sporty Car,NY,55.0
+Prestige Sporty Car,OH,42.0
+Prestige Sporty Car,OK,44.0
+Prestige Sporty Car,OR,41.0
+Prestige Sporty Car,PA,42.0
+Prestige Sporty Car,RI,45.0
+Prestige Sporty Car,SC,26.0
+Prestige Sporty Car,SD,19.0
+Prestige Sporty Car,TN,31.0
+Prestige Sporty Car,TX,53.0
+Prestige Sporty Car,UT,45.0
+Prestige Sporty Car,VA,41.0
+Prestige Sporty Car,VT,34.0
+Prestige Sporty Car,WA,56.0
+Prestige Sporty Car,WI,40.0
+Prestige Sporty Car,WV,28.0
+Prestige Sporty Car,WY,29.0
+Basic Luxury Car,AK,46.0
+Basic Luxury Car,AL,25.0
+Basic Luxury Car,AR,32.0
+Basic Luxury Car,AZ,57.0
+Basic Luxury Car,CA,66.0
+Basic Luxury Car,CO,59.0
+Basic Luxury Car,CT,43.0
+Basic Luxury Car,DE,52.0
+Basic Luxury Car,FL,52.0
+Basic Luxury Car,GA,36.0
+Basic Luxury Car,HI,54.0
+Basic Luxury Car,IA,30.0
+Basic Luxury Car,ID,32.0
+Basic Luxury Car,IL,58.0
+Basic Luxury Car,IN,38.0
+Basic Luxury Car,KS,41.0
+Basic Luxury Car,KY,33.0
+Basic Luxury Car,LA,37.0
+Basic Luxury Car,MA,44.0
+Basic Luxury Car,MD,41.0
+Basic Luxury Car,ME,24.0
+Basic Luxury Car,MI,41.0
+Basic Luxury Car,MN,48.0
+Basic Luxury Car,MO,43.0
+Basic Luxury Car,MS,27.0
+Basic Luxury Car,MT,45.0
+Basic Luxury Car,NC,28.0
+Basic Luxury Car,ND,27.0
+Basic Luxury Car,NE,43.0
+Basic Luxury Car,NH,31.0
+Basic Luxury Car,NJ,56.0
+Basic Luxury Car,NM,31.0
+Basic Luxury Car,NV,49.0
+Basic Luxury Car,NY,55.0
+Basic Luxury Car,OH,41.0
+Basic Luxury Car,OK,42.0
+Basic Luxury Car,OR,40.0
+Basic Luxury Car,PA,42.0
+Basic Luxury Car,RI,40.0
+Basic Luxury Car,SC,24.0
+Basic Luxury Car,SD,27.0
+Basic Luxury Car,TN,30.0
+Basic Luxury Car,TX,53.0
+Basic Luxury Car,UT,42.0
+Basic Luxury Car,VA,41.0
+Basic Luxury Car,VT,25.0
+Basic Luxury Car,WA,55.0
+Basic Luxury Car,WI,44.0
+Basic Luxury Car,WV,27.0
+Basic Luxury Car,WY,28.0
+Basic Sporty Car,AK,52.0
+Basic Sporty Car,AL,30.0
+Basic Sporty Car,AR,31.0
+Basic Sporty Car,AZ,70.0
+Basic Sporty Car,CA,68.0
+Basic Sporty Car,CO,55.0
+Basic Sporty Car,CT,50.0
+Basic Sporty Car,DE,41.0
+Basic Sporty Car,FL,54.0
+Basic Sporty Car,GA,40.0
+Basic Sporty Car,HI,61.0
+Basic Sporty Car,IA,33.0
+Basic Sporty Car,ID,36.0
+Basic Sporty Car,IL,51.0
+Basic Sporty Car,IN,40.0
+Basic Sporty Car,KS,36.0
+Basic Sporty Car,KY,30.0
+Basic Sporty Car,LA,38.0
+Basic Sporty Car,MA,51.0
+Basic Sporty Car,MD,49.0
+Basic Sporty Car,ME,30.0
+Basic Sporty Car,MI,45.0
+Basic Sporty Car,MN,46.0
+Basic Sporty Car,MO,41.0
+Basic Sporty Car,MS,33.0
+Basic Sporty Car,MT,43.0
+Basic Sporty Car,NC,36.0
+Basic Sporty Car,ND,23.0
+Basic Sporty Car,NE,47.0
+Basic Sporty Car,NH,40.0
+Basic Sporty Car,NJ,63.0
+Basic Sporty Car,NM,39.0
+Basic Sporty Car,NV,62.0
+Basic Sporty Car,NY,55.0
+Basic Sporty Car,OH,43.0
+Basic Sporty Car,OK,45.0
+Basic Sporty Car,OR,45.0
+Basic Sporty Car,PA,45.0
+Basic Sporty Car,RI,54.0
+Basic Sporty Car,SC,33.0
+Basic Sporty Car,SD,23.0
+Basic Sporty Car,TN,36.0
+Basic Sporty Car,TX,56.0
+Basic Sporty Car,UT,54.0
+Basic Sporty Car,VA,44.0
+Basic Sporty Car,VT,35.0
+Basic Sporty Car,WA,59.0
+Basic Sporty Car,WI,37.0
+Basic Sporty Car,WV,31.0
+Basic Sporty Car,WY,25.0
+Lower Midsize Car,AK,54.0
+Lower Midsize Car,AL,30.0
+Lower Midsize Car,AR,30.0
+Lower Midsize Car,AZ,68.0
+Lower Midsize Car,CA,67.0
+Lower Midsize Car,CO,57.0
+Lower Midsize Car,CT,51.0
+Lower Midsize Car,DE,44.0
+Lower Midsize Car,FL,54.0
+Lower Midsize Car,GA,41.0
+Lower Midsize Car,HI,60.0
+Lower Midsize Car,IA,33.0
+Lower Midsize Car,ID,35.0
+Lower Midsize Car,IL,53.0
+Lower Midsize Car,IN,42.0
+Lower Midsize Car,KS,37.0
+Lower Midsize Car,KY,30.0
+Lower Midsize Car,LA,40.0
+Lower Midsize Car,MA,52.0
+Lower Midsize Car,MD,49.0
+Lower Midsize Car,ME,29.0
+Lower Midsize Car,MI,44.0
+Lower Midsize Car,MN,48.0
+Lower Midsize Car,MO,43.0
+Lower Midsize Car,MS,31.0
+Lower Midsize Car,MT,36.0
+Lower Midsize Car,NC,36.0
+Lower Midsize Car,ND,22.0
+Lower Midsize Car,NE,48.0
+Lower Midsize Car,NH,40.0
+Lower Midsize Car,NJ,64.0
+Lower Midsize Car,NM,38.0
+Lower Midsize Car,NV,61.0
+Lower Midsize Car,NY,56.0
+Lower Midsize Car,OH,45.0
+Lower Midsize Car,OK,47.0
+Lower Midsize Car,OR,45.0
+Lower Midsize Car,PA,47.0
+Lower Midsize Car,RI,52.0
+Lower Midsize Car,SC,32.0
+Lower Midsize Car,SD,27.0
+Lower Midsize Car,TN,37.0
+Lower Midsize Car,TX,57.0
+Lower Midsize Car,UT,54.0
+Lower Midsize Car,VA,45.0
+Lower Midsize Car,VT,32.0
+Lower Midsize Car,WA,58.0
+Lower Midsize Car,WI,39.0
+Lower Midsize Car,WV,31.0
+Lower Midsize Car,WY,24.0
+Middle Luxury Car,AK,47.0
+Middle Luxury Car,AL,25.0
+Middle Luxury Car,AR,33.0
+Middle Luxury Car,AZ,59.0
+Middle Luxury Car,CA,67.0
+Middle Luxury Car,CO,58.0
+Middle Luxury Car,CT,45.0
+Middle Luxury Car,DE,58.0
+Middle Luxury Car,FL,52.0
+Middle Luxury Car,GA,36.0
+Middle Luxury Car,HI,55.0
+Middle Luxury Car,IA,31.0
+Middle Luxury Car,ID,31.0
+Middle Luxury Car,IL,57.0
+Middle Luxury Car,IN,38.0
+Middle Luxury Car,KS,41.0
+Middle Luxury Car,KY,32.0
+Middle Luxury Car,LA,38.0
+Middle Luxury Car,MA,43.0
+Middle Luxury Car,MD,41.0
+Middle Luxury Car,ME,28.0
+Middle Luxury Car,MI,42.0
+Middle Luxury Car,MN,47.0
+Middle Luxury Car,MO,41.0
+Middle Luxury Car,MS,28.0
+Middle Luxury Car,MT,41.0
+Middle Luxury Car,NC,29.0
+Middle Luxury Car,ND,24.0
+Middle Luxury Car,NE,46.0
+Middle Luxury Car,NH,31.0
+Middle Luxury Car,NJ,58.0
+Middle Luxury Car,NM,32.0
+Middle Luxury Car,NV,50.0
+Middle Luxury Car,NY,57.0
+Middle Luxury Car,OH,42.0
+Middle Luxury Car,OK,44.0
+Middle Luxury Car,OR,40.0
+Middle Luxury Car,PA,44.0
+Middle Luxury Car,RI,40.0
+Middle Luxury Car,SC,22.0
+Middle Luxury Car,SD,22.0
+Middle Luxury Car,TN,30.0
+Middle Luxury Car,TX,55.0
+Middle Luxury Car,UT,43.0
+Middle Luxury Car,VA,41.0
+Middle Luxury Car,VT,28.0
+Middle Luxury Car,WA,56.0
+Middle Luxury Car,WI,44.0
+Middle Luxury Car,WV,28.0
+Middle Luxury Car,WY,23.0
+Fullsize Pickup,AK,59.0
+Fullsize Pickup,AL,40.0
+Fullsize Pickup,AR,43.0
+Fullsize Pickup,AZ,76.0
+Fullsize Pickup,CA,70.0
+Fullsize Pickup,CO,56.0
+Fullsize Pickup,CT,62.0
+Fullsize Pickup,DE,46.0
+Fullsize Pickup,FL,63.0
+Fullsize Pickup,GA,47.0
+Fullsize Pickup,HI,73.0
+Fullsize Pickup,IA,37.0
+Fullsize Pickup,ID,42.0
+Fullsize Pickup,IL,45.0
+Fullsize Pickup,IN,47.0
+Fullsize Pickup,KS,37.0
+Fullsize Pickup,KY,34.0
+Fullsize Pickup,LA,44.0
+Fullsize Pickup,MA,63.0
+Fullsize Pickup,MD,57.0
+Fullsize Pickup,ME,37.0
+Fullsize Pickup,MI,47.0
+Fullsize Pickup,MN,43.0
+Fullsize Pickup,MO,43.0
+Fullsize Pickup,MS,37.0
+Fullsize Pickup,MT,29.0
+Fullsize Pickup,NC,47.0
+Fullsize Pickup,ND,26.0
+Fullsize Pickup,NE,45.0
+Fullsize Pickup,NH,47.0
+Fullsize Pickup,NJ,71.0
+Fullsize Pickup,NM,45.0
+Fullsize Pickup,NV,66.0
+Fullsize Pickup,NY,52.0
+Fullsize Pickup,OH,48.0
+Fullsize Pickup,OK,44.0
+Fullsize Pickup,OR,49.0
+Fullsize Pickup,PA,49.0
+Fullsize Pickup,RI,68.0
+Fullsize Pickup,SC,43.0
+Fullsize Pickup,SD,24.0
+Fullsize Pickup,TN,44.0
+Fullsize Pickup,TX,57.0
+Fullsize Pickup,UT,55.0
+Fullsize Pickup,VA,49.0
+Fullsize Pickup,VT,39.0
+Fullsize Pickup,WA,58.0
+Fullsize Pickup,WI,35.0
+Fullsize Pickup,WV,38.0
+Fullsize Pickup,WY,20.0
+Fullsize Utility,AK,51.0
+Fullsize Utility,AL,28.0
+Fullsize Utility,AR,31.0
+Fullsize Utility,AZ,66.0
+Fullsize Utility,CA,68.0
+Fullsize Utility,CO,57.0
+Fullsize Utility,CT,51.0
+Fullsize Utility,DE,53.0
+Fullsize Utility,FL,55.0
+Fullsize Utility,GA,39.0
+Fullsize Utility,HI,59.0
+Fullsize Utility,IA,31.0
+Fullsize Utility,ID,34.0
+Fullsize Utility,IL,56.0
+Fullsize Utility,IN,41.0
+Fullsize Utility,KS,40.0
+Fullsize Utility,KY,30.0
+Fullsize Utility,LA,36.0
+Fullsize Utility,MA,52.0
+Fullsize Utility,MD,47.0
+Fullsize Utility,ME,30.0
+Fullsize Utility,MI,42.0
+Fullsize Utility,MN,46.0
+Fullsize Utility,MO,40.0
+Fullsize Utility,MS,30.0
+Fullsize Utility,MT,31.0
+Fullsize Utility,NC,35.0
+Fullsize Utility,ND,18.0
+Fullsize Utility,NE,43.0
+Fullsize Utility,NH,39.0
+Fullsize Utility,NJ,64.0
+Fullsize Utility,NM,37.0
+Fullsize Utility,NV,53.0
+Fullsize Utility,NY,60.0
+Fullsize Utility,OH,45.0
+Fullsize Utility,OK,43.0
+Fullsize Utility,OR,42.0
+Fullsize Utility,PA,47.0
+Fullsize Utility,RI,52.0
+Fullsize Utility,SC,30.0
+Fullsize Utility,SD,21.0
+Fullsize Utility,TN,35.0
+Fullsize Utility,TX,54.0
+Fullsize Utility,UT,48.0
+Fullsize Utility,VA,45.0
+Fullsize Utility,VT,33.0
+Fullsize Utility,WA,57.0
+Fullsize Utility,WI,38.0
+Fullsize Utility,WV,30.0
+Fullsize Utility,WY,20.0
+Sport Utility,AK,56.0
+Sport Utility,AL,32.0
+Sport Utility,AR,32.0
+Sport Utility,AZ,70.0
+Sport Utility,CA,68.0
+Sport Utility,CO,61.0
+Sport Utility,CT,54.0
+Sport Utility,DE,43.0
+Sport Utility,FL,55.0
+Sport Utility,GA,42.0
+Sport Utility,HI,64.0
+Sport Utility,IA,34.0
+Sport Utility,ID,39.0
+Sport Utility,IL,54.0
+Sport Utility,IN,43.0
+Sport Utility,KS,38.0
+Sport Utility,KY,31.0
+Sport Utility,LA,40.0
+Sport Utility,MA,55.0
+Sport Utility,MD,51.0
+Sport Utility,ME,30.0
+Sport Utility,MI,43.0
+Sport Utility,MN,49.0
+Sport Utility,MO,43.0
+Sport Utility,MS,32.0
+Sport Utility,MT,32.0
+Sport Utility,NC,39.0
+Sport Utility,ND,20.0
+Sport Utility,NE,50.0
+Sport Utility,NH,42.0
+Sport Utility,NJ,66.0
+Sport Utility,NM,39.0
+Sport Utility,NV,61.0
+Sport Utility,NY,55.0
+Sport Utility,OH,46.0
+Sport Utility,OK,47.0
+Sport Utility,OR,47.0
+Sport Utility,PA,46.0
+Sport Utility,RI,56.0
+Sport Utility,SC,35.0
+Sport Utility,SD,25.0
+Sport Utility,TN,39.0
+Sport Utility,TX,56.0
+Sport Utility,UT,53.0
+Sport Utility,VA,45.0
+Sport Utility,VT,33.0
+Sport Utility,WA,58.0
+Sport Utility,WI,37.0
+Sport Utility,WV,31.0
+Sport Utility,WY,20.0
+Upper Midsize Car,AK,50.0
+Upper Midsize Car,AL,33.0
+Upper Midsize Car,AR,35.0
+Upper Midsize Car,AZ,70.0
+Upper Midsize Car,CA,68.0
+Upper Midsize Car,CO,55.0
+Upper Midsize Car,CT,55.0
+Upper Midsize Car,DE,48.0
+Upper Midsize Car,FL,57.0
+Upper Midsize Car,GA,44.0
+Upper Midsize Car,HI,59.0
+Upper Midsize Car,IA,31.0
+Upper Midsize Car,ID,34.0
+Upper Midsize Car,IL,52.0
+Upper Midsize Car,IN,43.0
+Upper Midsize Car,KS,37.0
+Upper Midsize Car,KY,31.0
+Upper Midsize Car,LA,43.0
+Upper Midsize Car,MA,54.0
+Upper Midsize Car,MD,52.0
+Upper Midsize Car,ME,33.0
+Upper Midsize Car,MI,46.0
+Upper Midsize Car,MN,41.0
+Upper Midsize Car,MO,43.0
+Upper Midsize Car,MS,34.0
+Upper Midsize Car,MT,31.0
+Upper Midsize Car,NC,39.0
+Upper Midsize Car,ND,19.0
+Upper Midsize Car,NE,44.0
+Upper Midsize Car,NH,45.0
+Upper Midsize Car,NJ,68.0
+Upper Midsize Car,NM,40.0
+Upper Midsize Car,NV,62.0
+Upper Midsize Car,NY,59.0
+Upper Midsize Car,OH,46.0
+Upper Midsize Car,OK,47.0
+Upper Midsize Car,OR,44.0
+Upper Midsize Car,PA,50.0
+Upper Midsize Car,RI,56.0
+Upper Midsize Car,SC,34.0
+Upper Midsize Car,SD,20.0
+Upper Midsize Car,TN,39.0
+Upper Midsize Car,TX,58.0
+Upper Midsize Car,UT,53.0
+Upper Midsize Car,VA,46.0
+Upper Midsize Car,VT,35.0
+Upper Midsize Car,WA,57.0
+Upper Midsize Car,WI,37.0
+Upper Midsize Car,WV,34.0
+Upper Midsize Car,WY,19.0
+Fullsize Van Cargo,AK,53.0
+Fullsize Van Cargo,AL,34.0
+Fullsize Van Cargo,AR,36.0
+Fullsize Van Cargo,AZ,52.0
+Fullsize Van Cargo,CA,66.0
+Fullsize Van Cargo,CO,55.0
+Fullsize Van Cargo,CT,53.0
+Fullsize Van Cargo,DE,46.0
+Fullsize Van Cargo,FL,56.0
+Fullsize Van Cargo,GA,43.0
+Fullsize Van Cargo,HI,60.0
+Fullsize Van Cargo,IA,35.0
+Fullsize Van Cargo,ID,37.0
+Fullsize Van Cargo,IL,55.0
+Fullsize Van Cargo,IN,42.0
+Fullsize Van Cargo,KS,34.0
+Fullsize Van Cargo,KY,34.0
+Fullsize Van Cargo,LA,44.0
+Fullsize Van Cargo,MA,53.0
+Fullsize Van Cargo,MD,51.0
+Fullsize Van Cargo,ME,36.0
+Fullsize Van Cargo,MI,40.0
+Fullsize Van Cargo,MN,43.0
+Fullsize Van Cargo,MO,42.0
+Fullsize Van Cargo,MS,31.0
+Fullsize Van Cargo,MT,42.0
+Fullsize Van Cargo,NC,36.0
+Fullsize Van Cargo,ND,23.0
+Fullsize Van Cargo,NE,42.0
+Fullsize Van Cargo,NH,43.0
+Fullsize Van Cargo,NJ,63.0
+Fullsize Van Cargo,NM,46.0
+Fullsize Van Cargo,NV,60.0
+Fullsize Van Cargo,NY,61.0
+Fullsize Van Cargo,OH,42.0
+Fullsize Van Cargo,OK,46.0
+Fullsize Van Cargo,OR,41.0
+Fullsize Van Cargo,PA,46.0
+Fullsize Van Cargo,RI,54.0
+Fullsize Van Cargo,SC,36.0
+Fullsize Van Cargo,SD,24.0
+Fullsize Van Cargo,TN,38.0
+Fullsize Van Cargo,TX,55.0
+Fullsize Van Cargo,UT,47.0
+Fullsize Van Cargo,VA,48.0
+Fullsize Van Cargo,VT,42.0
+Fullsize Van Cargo,WA,53.0
+Fullsize Van Cargo,WI,38.0
+Fullsize Van Cargo,WV,35.0
+Fullsize Van Cargo,WY,26.0
+Midsize Pickup,AK,62.0
+Midsize Pickup,AL,34.0
+Midsize Pickup,AR,34.0
+Midsize Pickup,AZ,73.0
+Midsize Pickup,CA,72.0
+Midsize Pickup,CO,60.0
+Midsize Pickup,CT,55.0
+Midsize Pickup,DE,40.0
+Midsize Pickup,FL,57.0
+Midsize Pickup,GA,43.0
+Midsize Pickup,HI,69.0
+Midsize Pickup,IA,35.0
+Midsize Pickup,ID,42.0
+Midsize Pickup,IL,46.0
+Midsize Pickup,IN,43.0
+Midsize Pickup,KS,37.0
+Midsize Pickup,KY,30.0
+Midsize Pickup,LA,39.0
+Midsize Pickup,MA,56.0
+Midsize Pickup,MD,52.0
+Midsize Pickup,ME,35.0
+Midsize Pickup,MI,41.0
+Midsize Pickup,MN,48.0
+Midsize Pickup,MO,42.0
+Midsize Pickup,MS,34.0
+Midsize Pickup,MT,32.0
+Midsize Pickup,NC,41.0
+Midsize Pickup,ND,23.0
+Midsize Pickup,NE,49.0
+Midsize Pickup,NH,40.0
+Midsize Pickup,NJ,67.0
+Midsize Pickup,NM,44.0
+Midsize Pickup,NV,67.0
+Midsize Pickup,NY,49.0
+Midsize Pickup,OH,45.0
+Midsize Pickup,OK,49.0
+Midsize Pickup,OR,49.0
+Midsize Pickup,PA,44.0
+Midsize Pickup,RI,59.0
+Midsize Pickup,SC,37.0
+Midsize Pickup,SD,26.0
+Midsize Pickup,TN,40.0
+Midsize Pickup,TX,57.0
+Midsize Pickup,UT,57.0
+Midsize Pickup,VA,44.0
+Midsize Pickup,VT,32.0
+Midsize Pickup,WA,58.0
+Midsize Pickup,WI,38.0
+Midsize Pickup,WV,32.0
+Midsize Pickup,WY,20.0
+Mini Sport Utility,AK,49.0
+Mini Sport Utility,AL,28.0
+Mini Sport Utility,AR,29.0
+Mini Sport Utility,AZ,63.0
+Mini Sport Utility,CA,69.0
+Mini Sport Utility,CO,61.0
+Mini Sport Utility,CT,47.0
+Mini Sport Utility,DE,49.0
+Mini Sport Utility,FL,55.0
+Mini Sport Utility,GA,40.0
+Mini Sport Utility,HI,59.0
+Mini Sport Utility,IA,31.0
+Mini Sport Utility,ID,32.0
+Mini Sport Utility,IL,58.0
+Mini Sport Utility,IN,38.0
+Mini Sport Utility,KS,42.0
+Mini Sport Utility,KY,29.0
+Mini Sport Utility,LA,37.0
+Mini Sport Utility,MA,50.0
+Mini Sport Utility,MD,45.0
+Mini Sport Utility,ME,24.0
+Mini Sport Utility,MI,42.0
+Mini Sport Utility,MN,51.0
+Mini Sport Utility,MO,41.0
+Mini Sport Utility,MS,29.0
+Mini Sport Utility,MT,41.0
+Mini Sport Utility,NC,34.0
+Mini Sport Utility,ND,22.0
+Mini Sport Utility,NE,47.0
+Mini Sport Utility,NH,35.0
+Mini Sport Utility,NJ,61.0
+Mini Sport Utility,NM,35.0
+Mini Sport Utility,NV,52.0
+Mini Sport Utility,NY,56.0
+Mini Sport Utility,OH,42.0
+Mini Sport Utility,OK,45.0
+Mini Sport Utility,OR,42.0
+Mini Sport Utility,PA,42.0
+Mini Sport Utility,RI,49.0
+Mini Sport Utility,SC,28.0
+Mini Sport Utility,SD,29.0
+Mini Sport Utility,TN,33.0
+Mini Sport Utility,TX,54.0
+Mini Sport Utility,UT,48.0
+Mini Sport Utility,VA,43.0
+Mini Sport Utility,VT,27.0
+Mini Sport Utility,WA,57.0
+Mini Sport Utility,WI,38.0
+Mini Sport Utility,WV,26.0
+Mini Sport Utility,WY,20.0
+Minivan Passenger,AK,55.0
+Minivan Passenger,AL,35.0
+Minivan Passenger,AR,32.0
+Minivan Passenger,AZ,70.0
+Minivan Passenger,CA,68.0
+Minivan Passenger,CO,59.0
+Minivan Passenger,CT,54.0
+Minivan Passenger,DE,43.0
+Minivan Passenger,FL,52.0
+Minivan Passenger,GA,44.0
+Minivan Passenger,HI,63.0
+Minivan Passenger,IA,32.0
+Minivan Passenger,ID,38.0
+Minivan Passenger,IL,51.0
+Minivan Passenger,IN,44.0
+Minivan Passenger,KS,38.0
+Minivan Passenger,KY,33.0
+Minivan Passenger,LA,44.0
+Minivan Passenger,MA,57.0
+Minivan Passenger,MD,51.0
+Minivan Passenger,ME,33.0
+Minivan Passenger,MI,43.0
+Minivan Passenger,MN,46.0
+Minivan Passenger,MO,44.0
+Minivan Passenger,MS,35.0
+Minivan Passenger,MT,38.0
+Minivan Passenger,NC,40.0
+Minivan Passenger,ND,21.0
+Minivan Passenger,NE,46.0
+Minivan Passenger,NH,45.0
+Minivan Passenger,NJ,67.0
+Minivan Passenger,NM,42.0
+Minivan Passenger,NV,61.0
+Minivan Passenger,NY,58.0
+Minivan Passenger,OH,46.0
+Minivan Passenger,OK,47.0
+Minivan Passenger,OR,47.0
+Minivan Passenger,PA,47.0
+Minivan Passenger,RI,55.0
+Minivan Passenger,SC,36.0
+Minivan Passenger,SD,24.0
+Minivan Passenger,TN,39.0
+Minivan Passenger,TX,59.0
+Minivan Passenger,UT,56.0
+Minivan Passenger,VA,47.0
+Minivan Passenger,VT,35.0
+Minivan Passenger,WA,60.0
+Minivan Passenger,WI,37.0
+Minivan Passenger,WV,35.0
+Minivan Passenger,WY,26.0
