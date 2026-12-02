@@ -24,7 +24,7 @@ experiment:
   target: "pp_pip"
   exposure: "ee_pip_imps"
   coverage: "pip"
-  loss_cap: 100000  # PIP loss cap (review for Michigan)
+  loss_cap: 125000  # Michigan (unlimited PIP): see results/loss_cutoffs.csv (tools/pip_loss_cutoffs.py); 250k/500k ranked worse on holdout; load excess separately
   loss_type: pip
   exposure_floor: 0.0833  # min exposure (1 month); applied with or without loss_cap
   vehicle_type: "ALL"  # column used in exclusion.csv / monotonicity.csv
@@ -102,15 +102,18 @@ model:
   glm_init_transform: "log"
   glm_prediction_column: "pred_pp_liab_1p"  # 1p GLM column is the PIP GLM
 
+# Michigan: ~1.27M train rows but only ~3k claims and a heavy tail (500k cap) -> shallow,
+# slow, heavily regularised start (car params gave best iteration 67 and train/test gini 0.48/0.29)
 xgboost:
   objective: "reg:tweedie"
   tweedie_variance_power: 1.5
   eval_metric: "tweedie-nloglik"
-  learning_rate: 0.05
-  max_depth: 4
-  min_child_weight: 1000
-  subsample: 1.0
-  colsample_bytree: 1.0
+  learning_rate: 0.03
+  max_depth: 3
+  min_child_weight: 20000
+  subsample: 0.8
+  colsample_bytree: 0.7
+  reg_lambda: 50
   alpha: 10
   n_estimators: 3000
   early_stopping_rounds: 150
@@ -126,7 +129,7 @@ execution:
     stage_04bx: true  # stack sources + build lookups (templates/pip)
     stage_04c: true
     stage_05a: true
-    stage_05b: false
+    stage_05b: true
     stage_05c: true
     stage_06: true
     stage_07a: true
@@ -142,16 +145,17 @@ execution:
 
 hyperparameter_optimization:
   method: "optuna"
-  n_trials: 100
+  n_trials: 60
   timeout_minutes: 60
+  # Narrow grid around the start above (Michigan: few claims, heavy tail -> regularised side)
   param_grid:
-    max_depth: [2, 3, 4]
-    learning_rate: [0.02, 0.05]
-    min_child_weight: [2000, 5000, 10000, 20000]
+    max_depth: [2, 3]
+    learning_rate: [0.02, 0.03]
+    min_child_weight: [10000, 20000, 40000, 80000]
     subsample: [0.7, 0.8]
-    colsample_bytree: [0.7, 1.0]
-    tweedie_variance_power: [1.2, 1.3, 1.4]
-    reg_lambda: [1, 10, 50]
+    colsample_bytree: [0.5, 0.7]
+    tweedie_variance_power: [1.3, 1.5, 1.7]
+    reg_lambda: [10, 50, 100]
   scoring:
     bins: 10
     fit_threshold: 0.70
