@@ -24,8 +24,7 @@ experiment:
   target: "pp_pip"
   exposure: "ee_pip_imps"
   coverage: "pip"
-  loss_cap: 125000  # Michigan (unlimited PIP): see results/loss_cutoffs.csv (tools/pip_loss_cutoffs.py); 250k/500k ranked worse on holdout; load excess separately
-  loss_type: pip
+  loss_cap: 125000  # Michigan (unlimited PIP): see results/loss_cutoffs.csv 
   exposure_floor: 0.0833  # min exposure (1 month); applied with or without loss_cap
   vehicle_type: "ALL"  # column used in exclusion.csv / monotonicity.csv
 
