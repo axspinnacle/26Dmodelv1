@@ -20,6 +20,30 @@ def apply_type_conversions(data, type_conversions_path, verbose=True):
     return data
 
 
+def apply_state_filter(data, cfg, verbose=True):
+    """Keep rows by state (config 'data_filter': state_column + states_include or states_exclude).
+
+    No 'data_filter' section = no change. Used by stage 01 and 08 scoring so both see the same states.
+    """
+    flt = cfg.get('data_filter') or {}
+    inc, exc = flt.get('states_include'), flt.get('states_exclude')
+    if not inc and not exc:
+        return data
+    if inc and exc:
+        raise ValueError("data_filter: give states_include or states_exclude, not both")
+    st = data[flt.get('state_column', 'st_raw')].astype('string').str.strip().str.upper()
+    if inc:
+        keep = st.isin([s.upper() for s in inc]).fillna(False).to_numpy(bool)
+    else:
+        keep = (~st.isin([s.upper() for s in exc])).fillna(True).to_numpy(bool)
+    if verbose:
+        rule = f"include {inc}" if inc else f"exclude {exc}"
+        print(f"  State filter ({rule}): {len(data):,} -> {int(keep.sum()):,} rows")
+    out = data.loc[keep]
+    # A plain row-number index is renumbered so parquet does not save it as a column
+    return out.reset_index(drop=True) if isinstance(data.index, pd.RangeIndex) else out
+
+
 def impute_from_defaults(data, cfg, verbose=True):
     """Fill missing values from a state x vehicle_type defaults table (config 'imputation' section).
 
