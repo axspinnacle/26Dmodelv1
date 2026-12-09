@@ -117,20 +117,20 @@ xgboost:
   verbosity: 1
 execution:
   stages:
-    stage_01: true
-    stage_02: true
-    stage_03: true
-    stage_04a: true
-    stage_04b: true
-    stage_04c: true
-    stage_05a: true
-    stage_05b: true
-    stage_05c: true
-    stage_06: true
+    stage_01: false   # Data assembly
+    stage_02: false   # Data conditioning  
+    stage_03: false   # Verification
+    stage_04a: false  # PCA feature engineering
+    stage_04b: false   # Train/test split by fold
+    stage_04c: false   # Feature encoding + model prep
+    stage_05a: false   # Initial model fit (validation)
+    stage_05b: false   # Hyperparameter optimization
+    stage_05c: true   # Production model training
+    stage_06: true    # SHAP dataframe
     stage_07a: true   # SHAP summary (importance tables, overall charts)
     stage_07b: true   # SHAP per-feature plots (residual + range)
-    stage_08: true
-    stage_08b: true
+    stage_08: true    # Scoring (holdout/new data)
+    stage_08b: true    # Gini analysis (train/test/holdout)
     stage_09a: true    # Value-adjusted lift (decile + percentile)
     stage_09b: true    # Company lift
     stage_09c: true    # Standard vs non-standard lift
