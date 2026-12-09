@@ -89,7 +89,7 @@ features:
 # PCA Feature Engineering Configuration
 feature_engineering:
   pca:
-    enabled: false                           # Toggle PCA feature engineering on/off
+    enabled: true                           # Toggle PCA feature engineering on/off
     features_file: "pca_features.csv"       # CSV with column_name, pca_group, notes
     group_column: "pca_group"               # Column name containing group tags
     max_components: 5                       # Maximum components per group (takes priority if set)
@@ -124,14 +124,14 @@ xgboost:
 # Execution control
 execution:
   stages:
-    stage_01: true   # Data assembly
-    stage_02: true   # Data conditioning  
-    stage_03: true   # Verification
+    stage_01: false   # Data assembly
+    stage_02: false   # Data conditioning  
+    stage_03: false   # Verification
     stage_04a: false  # PCA feature engineering
-    stage_04b: true   # Train/test split by fold
-    stage_04c: true   # Feature encoding + model prep
-    stage_05a: true   # Initial model fit (validation)
-    stage_05b: true   # Hyperparameter optimization
+    stage_04b: false   # Train/test split by fold
+    stage_04c: false   # Feature encoding + model prep
+    stage_05a: false   # Initial model fit (validation)
+    stage_05b: false   # Hyperparameter optimization
     stage_05c: true   # Production model training
     stage_06: true    # SHAP dataframe
     stage_07a: true   # SHAP summary (importance tables, overall charts)
