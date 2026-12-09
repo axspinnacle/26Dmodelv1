@@ -88,7 +88,7 @@ features:
 # PCA Feature Engineering Configuration
 feature_engineering:
   pca:
-    enabled: true                           # Toggle PCA feature engineering on/off
+    enabled: false                           # Toggle PCA feature engineering on/off
     features_file: "pca_features.csv"       # CSV with column_name, pca_group, notes
     group_column: "pca_group"               # Column name containing group tags
     max_components: 5                       # Maximum components per group (takes priority if set)
@@ -126,7 +126,7 @@ execution:
     stage_01: true   # Data assembly
     stage_02: true   # Data conditioning  
     stage_03: true   # Verification
-    stage_04a: true  # PCA feature engineering
+    stage_04a: false  # PCA feature engineering
     stage_04b: true   # Train/test split by fold
     stage_04c: true   # Feature encoding + model prep
     stage_05a: true   # Initial model fit (validation)

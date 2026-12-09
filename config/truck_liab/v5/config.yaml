@@ -88,7 +88,7 @@ features:
   monotonicity_file: monotonicity.csv
 feature_engineering:
   pca:
-    enabled: true
+    enabled: false
     features_file: pca_features.csv
     group_column: pca_group
     max_components: 5
@@ -120,7 +120,7 @@ execution:
     stage_01: true
     stage_02: true
     stage_03: true
-    stage_04a: true
+    stage_04a: false
     stage_04b: true
     stage_04c: true
     stage_05a: true
