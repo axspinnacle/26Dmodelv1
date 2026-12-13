@@ -139,7 +139,7 @@ execution:
   cleanup_memory: true
 hyperparameter_optimization:
   method: optuna
-  n_trials: 100
+  n_trials: 40
   timeout_minutes: 60
   param_grid:
     max_depth:
