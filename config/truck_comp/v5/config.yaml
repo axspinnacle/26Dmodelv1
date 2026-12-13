@@ -149,7 +149,7 @@ execution:
 # Hyperparameter Optimization Configuration
 hyperparameter_optimization:
   method: "optuna"           # "grid" (default, no extra deps) or "optuna" (optional)
-  n_trials: 100              # For optuna (if method="optuna")
+  n_trials: 40              # For optuna (if method="optuna")
   timeout_minutes: 60        # Max time for optuna
   param_grid:                # Search space (same as car_liab)
     max_depth: [2, 3, 4]
