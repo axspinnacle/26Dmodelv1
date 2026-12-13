@@ -1,7 +1,6 @@
-# Approximate best params for suv_comp (05b not run).
-# Scaled from car_comp 05b result by positive-record ratio. Copy to output/suv_comp/v1/results/
+# v5 tuned by 05b (33 unique trials), copied from /home/carfax_shared/dmodel_carfax/exploration/Dmodel_output_data/suv_comp/v5/results on 2026-12-13
 colsample_bytree: 0.7
-learning_rate: 0.05
+learning_rate: 0.02
 max_depth: 3
 min_child_weight: 20000
 reg_lambda: 10
