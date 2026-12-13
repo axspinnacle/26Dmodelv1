@@ -72,16 +72,36 @@ def impute_from_defaults(data, cfg, verbose=True):
     return data
 
 
+def blank_when_present(data, cfg, verbose=True):
+    """Set a column to NaN on rows where another column has a value (config imputation.blank_when_present).
+
+    blank_when_present: {target: source} - target becomes NaN where source is non-null and non-zero.
+    Runs after defaults imputation, so blanked rows end as 0 in condition_data.
+    e.g. {amc_modeled_annual_mileage_raw: amc_annual_mileage_estimate_raw}: MAM only where AME is missing.
+    """
+    pairs = (cfg.get('imputation') or {}).get('blank_when_present') or {}
+    for target, source in pairs.items():
+        if target not in data.columns or source not in data.columns:
+            raise KeyError(f"blank_when_present: {target} or {source} not in data")
+        src = pd.to_numeric(data[source], errors='coerce')
+        present = (src.notna() & (src != 0)).to_numpy()
+        data.loc[present, target] = np.nan
+        if verbose:
+            print(f"  Blanked {target} where {source} is present: {int(present.sum()):,} of {len(data):,} rows")
+    return data
+
+
 def condition_data(df, cfg, type_conversions_path=None, copy=True):
     """Stage 02 conditioning, also used by 08 scoring so both match.
 
-    Order: type conversions, defaults imputation, then remaining numeric NaN -> 0.
+    Order: type conversions, defaults imputation, blank_when_present, then remaining numeric NaN -> 0.
     type_conversions_path: {config_path}/type_conversions.csv (scoring must pass it).
     """
     data = df.copy() if copy else df
 
     data = apply_type_conversions(data, type_conversions_path)
     data = impute_from_defaults(data, cfg)
+    data = blank_when_present(data, cfg)
 
     # Fill missing values in numeric columns with 0
     numeric_cols = data.select_dtypes(include=[np.number]).columns.tolist()

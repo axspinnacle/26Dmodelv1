@@ -67,6 +67,24 @@ def seed_best_params(config_path: str, output_base: str):
     import shutil
     src = Path(config_path) / '05b_best_params.yaml'
     dst = Path(output_base) / 'results' / '05b_best_params.yaml'
+    # hyperparameter_optimization.best_params_from: another version's config folder (e.g. config/car_coll/v5):
+    # use that run's tuned results/05b_best_params.yaml (on this machine) instead of the config default.
+    cfg = yaml.safe_load((Path(config_path) / 'config.yaml').read_text())
+    from_cfg = (cfg.get('hyperparameter_optimization') or {}).get('best_params_from')
+    if from_cfg:
+        pc_id = f"PC{Path('current.pc').read_text().strip()}"
+        other = yaml.safe_load((Path(from_cfg) / 'config.yaml').read_text())
+        src = Path(other['machines'][pc_id]['paths']['output_path']) / 'results' / '05b_best_params.yaml'
+        if not src.exists():
+            raise FileNotFoundError(f"best_params_from={from_cfg}: {src} not found (run its 05b first)")
+        if not dst.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(src, dst)
+            print(f"Best params: copied {src} -> {dst}")
+        same = yaml.safe_load(src.read_text()) == yaml.safe_load(dst.read_text())
+        source = f'tuned_{Path(from_cfg).name}' if same else '05b'
+        print(f"Best params: {dst} (source: {source})")
+        return source
     if not dst.exists():
         if not src.exists():
             print(f"Best params: none in {src} or {dst} (stage 05b must run)")

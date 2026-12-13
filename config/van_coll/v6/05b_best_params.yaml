@@ -1,0 +1,8 @@
+# v6 = v5 tuned params (no HPO in v6), from config/van_coll/v5/05b_best_params.yaml
+colsample_bytree: 1.0
+learning_rate: 0.02
+max_depth: 2
+min_child_weight: 20000
+reg_lambda: 50
+subsample: 0.8
+tweedie_variance_power: 1.3
