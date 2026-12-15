@@ -3,7 +3,7 @@
 
 experiment:
   name: "car_comp_v7"
-  description: "Car comprehensive model - baseline - v7 = v6 minus MAM minus days_since_first_failed_emissions_cal, vc_auto_dimming_rearview_mirror_raw; AME median-filled by state x vehicle type + missing flag; no HPO (v5 tuned params)"
+  description: "Car comprehensive model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM minus days_since_first_failed_emissions_cal, vc_auto_dimming_rearview_mirror_raw; AME median-filled by state x vehicle type + missing flag; no HPO (v5 tuned params)"
   target: "pp_comp"
   exposure: "ee_comp_imps"
   coverage: "comp"

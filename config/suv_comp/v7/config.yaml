@@ -3,7 +3,7 @@
 
 experiment:
   name: "suv_comp_v7"
-  description: "SUV comprehensive model - baseline - v7 = v6 minus MAM; AME median-filled by state x vehicle type + missing flag; no HPO (v5 tuned params)"
+  description: "SUV comprehensive model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM; AME median-filled by state x vehicle type + missing flag; no HPO (v5 tuned params)"
   target: "pp_comp"
   exposure: "ee_comp_imps"
   coverage: "comp"

@@ -164,7 +164,7 @@ owh_loo_days_raw,skip,continuous_numeric,5881,0,str,manual
 owh_loo_days_imps,numeric,continuous_numeric,5881,0,float64,auto
 owh_loo_years_cal,skip,medium_cardinality_categorical,29,0.92,object,manual
 owh_loo_years_imp,skip,continuous_numeric,30,0,float64,manual
-cef_est_curr_mi_grp_raw,skip,continuous_numeric,41,0,str,manual
+cef_est_curr_mi_grp_raw,numeric,continuous_numeric,41,0,str,auto
 cef_est_curr_mi_grp_imps,skip,continuous_numeric,40,0,float64,manual
 cef_ann_mi_grp_raw,skip,continuous_numeric,60,0,str,manual
 cef_ann_mi_grp_imps,skip,continuous_numeric,59,0,float64,manual
