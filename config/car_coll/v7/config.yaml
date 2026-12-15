@@ -3,7 +3,7 @@
 
 experiment:
   name: "car_coll_v7"
-  description: "Car Collision model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM; AME median-filled by state x vehicle type + missing flag; no HPO (v5 tuned params)"
+  description: "Car Collision model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM; AME median-filled by state x vehicle type; no HPO (v5 tuned params)"
   target: "pp_coll"
   exposure: "ee_coll_imps"
   coverage: "coll"
@@ -221,10 +221,10 @@ shap_analysis:
 # Fill missing values from a state x vehicle_type table (stage 02 and 08 scoring).
 # Only NaN is filled. add_missing_flag adds {column}_missing_ind (1 = was missing).
 # v7: MAM dropped. AME (amc_annual_mileage_estimate_raw) missing -> AME_median by state x vehicle type,
-# flag amc_annual_mileage_estimate_raw_missing_ind = 1 on filled rows.
+# No missing flag (v5 importance ranking has no such feature).
 imputation:
   defaults_file: "config/Default_values_AME_MAM.csv"
   state_column: st_raw
   columns:
     amc_annual_mileage_estimate_raw: AME_median
-  add_missing_flag: true
+  add_missing_flag: false

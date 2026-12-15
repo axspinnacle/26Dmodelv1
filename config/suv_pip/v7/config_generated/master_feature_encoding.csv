@@ -405,4 +405,3 @@ C1_Collision_Score,skip,continuous_numeric,645,0.91,float64,auto
 C1_Comprehensive_Score,skip,continuous_numeric,472,0.91,float64,auto
 C1_First_Party_Liability_Score,skip,continuous_numeric,185,0.91,float64,auto
 C1_Third_Party_Liability_Score,skip,continuous_numeric,235,0.91,float64,auto
-amc_annual_mileage_estimate_raw_missing_ind,numeric,,,,,manual
