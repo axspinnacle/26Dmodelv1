@@ -1,0 +1,21 @@
+Feature importance v5 (mean |SHAP| test set, one-hot summed to source column)
+model          n  top20%  top30%  top40%  #20 pct  #40 pct  n>=0.5%   n>0
+car_coll     132    74.2    82.0    87.1     1.03     0.43       35   130
+car_comp     125    71.3    82.9    89.5     1.38     0.52       40   119
+car_liab     137    74.6    82.7    87.8     1.04     0.41       35   122
+car_pip      106    75.5    84.2    89.7     1.05     0.43       37    94
+suv_coll     141    67.4    75.9    82.4     1.06     0.59       48   140
+suv_comp     152    63.5    72.3    78.7     1.20     0.56       45   150
+suv_liab     119    69.3    78.4    84.3     1.10     0.52       41   118
+suv_pip      116    77.1    85.4    90.3     1.21     0.40       34    95
+truck_coll    98    79.8    86.7    92.3     0.90     0.48       38    94
+truck_comp   101    73.3    83.4    90.3     1.19     0.57       41    95
+truck_liab   107    81.6    87.8    92.2     0.79     0.33       33    96
+truck_pip     50    87.3    96.1    99.2     1.31     0.16       29    47
+van_coll      32    99.8   100.0   100.0     0.13     0.00       13    22
+van_comp      36    96.8    99.9   100.0     0.61     0.00       21    32
+van_liab      45    92.0    98.9   100.0     0.92     0.00       28    35
+van_pip       32   100.0   100.0   100.0     0.80     0.00       20    20
+
+topK% = share of total importance in the top K source features; #K pct = share of the K-th;
+n>=0.5% = features with at least 0.5% share; n>0 = features the model used at all.
