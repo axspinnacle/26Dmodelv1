@@ -218,7 +218,7 @@ vc_acceleration_0_60_raw,numeric,continuous_numeric,21,90.71,float64,manual
 vc_acceleration_0_60_impa,skip,continuous_numeric,22,0,float64,manual
 vc_active_collision_avoidance_system_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_active_driving_assistance_raw,one_hot_encode,identifier,3,0,int64,manual
-vc_active_parking_assistance_raw,one_hot_encode,ordinal_0_5,3,0,int64,manual
+vc_active_parking_assistance_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
 vc_adaptive_cruise_control_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_antitheft_key_raw,skip,ordinal_0_5,1,0,int64,manual
 vc_aspiration_raw,skip,continuous_numeric,4,0,str,manual
@@ -232,7 +232,7 @@ vc_automatic_crash_notification_raw,skip,ordinal_0_5,2,0,int64,manual
 vc_automatic_emergency_braking_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_automatic_emergency_steering_raw,skip,ordinal_0_5,2,0,int64,manual
 vc_automatic_high_beams_raw,skip,ordinal_0_5,3,0,int64,manual
-vc_backup_camera_raw,one_hot_encode,ordinal_0_5,3,0,int64,manual
+vc_backup_camera_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
 vc_bed_length_raw,skip,unknown,0,100,float64,manual
 vc_bed_length_impa,skip,ordinal_0_5,1,0,float64,manual
 vc_blind_spot_camera_raw,skip,ordinal_0_5,3,0,int64,manual
@@ -252,7 +252,7 @@ vc_crumple_zones_raw,skip,ordinal_0_5,2,0,int64,manual
 vc_curb_weight_raw,skip,continuous_numeric,226,0,float64,manual
 vc_curb_weight_impa,skip,continuous_numeric,226,0,float64,manual
 vc_cylinders_raw,skip,discrete_numeric,4,0,str,manual
-vc_daytime_running_lights_raw,DROP,ordinal_0_5,3,0,int64,manual
+vc_daytime_running_lights_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
 vc_displacement_raw,numeric,discrete_numeric,13,0,str,manual
 vc_doors_raw,numeric,ordinal_0_5,4,0,float64,manual
 vc_doors_impm,skip,ordinal_0_5,4,0,float64,manual
@@ -265,10 +265,10 @@ vc_drive_type_rwd_ind,skip,ordinal_0_5,2,0,int64,manual
 vc_driver_attention_system_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_dvd_player_raw,remap_2to4_then_ordinal,ordinal_0_5,4,0,int64,manual
 vc_electronic_4wd_selector_raw,skip,ordinal_0_5,3,0,int64,manual
-vc_electronic_braking_system_raw,one_hot_encode,ordinal_0_5,3,0,int64,manual
+vc_electronic_braking_system_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
 vc_engine_type_hybrid_electric_ind,skip,ordinal_0_5,2,0,int64,manual
 vc_engine_valves_raw,skip,discrete_numeric,6,0,str,manual
-vc_fog_lights_raw,DROP,ordinal_0_5,3,0,int64,manual
+vc_fog_lights_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
 vc_fog_lights_rear_raw,skip,ordinal_0_5,1,0,int64,manual
 vc_forward_automatic_emergency_braking_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_forward_collision_warning_raw,skip,ordinal_0_5,3,0,int64,manual
@@ -345,8 +345,8 @@ vc_seating_rows_raw,skip,ordinal_0_5,2,12.09,float64,manual
 vc_seating_rows_impm,skip,ordinal_0_5,2,0,float64,manual
 vc_luxury_flag_ind,skip,ordinal_0_5,2,0,int64,manual
 vc_semiautomatic_parking_system_raw,skip,ordinal_0_5,1,0,int64,manual
-vc_side_mirror_turn_signals_raw,"binary: {0,1,2}->0 | {3,4,5}->1",ordinal_0_5,3,0,int64,manual
-vc_side_window_defogger_raw,DROP,ordinal_0_5,1,0,int64,manual
+vc_side_mirror_turn_signals_raw,skip,ordinal_0_5,3,0,int64,cap_v5_top40
+vc_side_window_defogger_raw,skip,ordinal_0_5,1,0,int64,cap_v5_top40
 vc_softtop_raw,skip,ordinal_0_5,1,0,int64,manual
 vc_speed_sensitive_volume_raw,"binary: {0,1,2}->0 | {3,4,5}->1",ordinal_0_5,3,0,int64,manual
 vc_subwoofer_raw,skip,ordinal_0_5,4,0,int64,manual
@@ -373,7 +373,7 @@ vc_veh_type_car_ind,skip,ordinal_0_5,1,0,int64,manual
 vc_veh_type_suv_ind,skip,ordinal_0_5,1,0,int64,manual
 vc_veh_type_van_ind,skip,ordinal_0_5,1,0,int64,manual
 vc_veh_type_truck_ind,skip,ordinal_0_5,1,0,int64,manual
-vc_video_display_raw,DROP,ordinal_0_5,2,0,int64,manual
+vc_video_display_raw,skip,ordinal_0_5,2,0,int64,cap_v5_top40
 vc_video_system_raw,skip,ordinal_0_5,2,0,int64,manual
 vc_visual_forward_collision_warning_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_wheelbase_raw,skip,continuous_numeric,27,0,float64,manual
@@ -383,7 +383,7 @@ vc_width_impa,numeric,continuous_numeric,36,0,float64,auto
 vc_wipers_automatic_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_wipers_heated_raw,skip,ordinal_0_5,3,0,int64,manual
 vc_wipers_speed_sensitive_raw,skip,ordinal_0_5,2,0,int64,manual
-insstate,DROP,continuous_numeric,50,0.66,str,manual
+insstate,skip,continuous_numeric,50,0.66,str,cap_v5_top40
 zpop,skip,continuous_numeric,8622,0.66,float64,auto
 zhu,skip,continuous_numeric,7460,0.66,float64,auto
 zarea,skip,continuous_numeric,9595,0.66,float64,auto

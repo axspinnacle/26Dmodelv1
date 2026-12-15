@@ -3,7 +3,7 @@
 
 experiment:
   name: "car_coll_v7"
-  description: "Car Collision model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM; AME median-filled by state x vehicle type; no HPO (v5 tuned params)"
+  description: "Car Collision model - baseline - v7 = v6 plus cef_est_curr_mi_grp_raw (back in), minus MAM; AME median-filled by state x vehicle type; capped at top 40 v5 features (feature_importance_v5.csv); no HPO (v5 tuned params)"
   target: "pp_coll"
   exposure: "ee_coll_imps"
   coverage: "coll"

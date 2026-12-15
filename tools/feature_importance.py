@@ -18,7 +18,9 @@ STEP 2 - on dev (after pulling the files), cap v7 at the top 40 of v5:
   python tools/feature_importance.py cap v5 v7 --top 40
     Ranks the features that are active in v7 (encoding != skip, not in exclusion.csv) by v5 importance,
     keeps the top N and sets the rest to skip (source 'cap_v5_top40') in master_feature_encoding.csv.
-    v7 features with no v5 importance (not in v5, or 0) are cut and listed.
+    v7 features with no v5 importance (not in v5, or 0) are cut and listed; with --fill-zero they are used
+    (encoding-file order) to top a model up to N when fewer than N features have importance > 0.
+    Features already skip (incl. exclusion fields, source 'exclusion') are never turned back on.
     The encoding file before the first cap is kept as master_feature_encoding_precap.csv; reruns start
     from it, so changing --top is safe. --undo restores it.
 
@@ -143,10 +145,16 @@ def cmd_cap(root, a):
                     .sort_values('importance', ascending=False, kind='stable'))
         no_imp = ranked.loc[ranked['importance'] <= 0, 'column_name'].tolist()
         keep = ranked[ranked['importance'] > 0].head(top)['column_name'].tolist()
+        filled = []
+        if a.fill_zero and len(keep) < top:   # top up with zero-importance active features, encoding-file order
+            filled = [c for c in no_imp][:top - len(keep)]
+            keep += filled
+            no_imp = [c for c in no_imp if c not in set(filled)]
         cut = [c for c in active if c not in set(keep)]
         enc.loc[enc['column_name'].isin(cut), ['encoding', 'source']] = ['skip', tag]
 
         print(f"{m:<11} active {len(active):>3} -> keep {len(keep):>2}, cut {len(cut):>3}"
+              + (f"  | filled with 0-importance: {filled}" if filled else "")
               + (f"  | no {src_ver} importance (cut): {no_imp}" if no_imp else ""))
         if a.verbose:
             print("            keep: " + ", ".join(keep))
@@ -172,6 +180,8 @@ def main():
     c.add_argument('--top', type=int, default=40)
     c.add_argument('--models', nargs='+')
     c.add_argument('--dry-run', action='store_true')
+    c.add_argument('--fill-zero', action='store_true',
+                   help='if fewer than N features have importance > 0, top up with zero-importance active features')
     c.add_argument('--undo', action='store_true', help='restore the pre-cap encoding file')
     c.add_argument('-v', '--verbose', action='store_true', help='list the kept features')
     a = ap.parse_args()
