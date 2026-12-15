@@ -1,0 +1,8 @@
+# v7 = v5 tuned params (no HPO in v7), from config/truck_coll/v5/05b_best_params.yaml
+colsample_bytree: 0.7
+learning_rate: 0.05
+max_depth: 2
+min_child_weight: 10000
+reg_lambda: 10
+subsample: 0.7
+tweedie_variance_power: 1.3
