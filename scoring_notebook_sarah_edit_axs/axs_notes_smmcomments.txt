@@ -9,6 +9,8 @@ Updates in the Data prep notebook
 SMM: I agree with rounding up. This should be reflected in the scoring notebooks. 
 AXS- DONE, Updated in code
 
+MeetingDecision: Agreed. No further change.
+
 2. Ratios: we should fill in hp_to_volume and hp_to_density, which are blank today. This is
    because the data dictionary never defined the two values they divide by:
    volume_100k   = length x width x height / 100,000, rounded
@@ -19,6 +21,8 @@ AXS- DONE, Updated in code
 SMM: Agreed
 AXS- DONE, Updated in code
 
+MeetingDecision: Agreed. No further change.
+
 3. Missing options: when an option field is N or blank, we should set it to 0, except 1 for these
    9: auto_hazard_flashers, cornering_lights, dvd_player, fog_lights_rear, headlights_leveling,
    heated_washer_jets, softtop, surround_sound, wipers_heated. This is because training used one
@@ -28,6 +32,8 @@ AXS- DONE, Updated in code
 SMM: Agreed
 AXS: DONE, Updated in code
 
+MeetingDecision: Agreed. No further change.
+
 4. Mileage band: we should take "Estimated Current Odometer" from the VH extract and round it down
    to the nearest 10,000 (e.g. 47,800 -> 40,000). This is because the extract has no "Estimated
    Current Mileage Group", so the notebook sets it to 0 for every VIN today.
@@ -35,11 +41,17 @@ AXS: DONE, Updated in code
 SMM: Agreed
 AXS- DONE, Updated in code
 
+MeetingDecision: Agreed. The mileage band is used as the GBM input only (see 6).
+
 5. Vehicle type: we should remove the step that changes some CARs to SUV. This is because training
    kept the type as it came in.
 
 SMM: I'm not sure about this being the correct step. Let's discuss more
 AXS- Rem0oved from scroing now. 
+
+MeetingDecision: Keep the step that changes a CAR to SUV when its depreciation BSST is Sport
+Utility or Fullsize Utility.
+AXS: Done. Put back in the Data prep notebook (Sarah's original code).
 
 6. Depreciation: we should use the mileage band from 4 as the odometer, use the average for the
    vehicle's age if it is missing, and remove the 200,000 cap. This is because, as we discussed, the pricing GLM,
@@ -52,6 +64,10 @@ Happy to get push back on this if you feel strongly and want to discuss.
 
 AXS- Added to code. doesnt affect modelling, only used in notebook 9. So no strong opinion either way. 
 
+MeetingDecision: Use Sarah's approach. Depreciation uses the raw odometer, capped at 200,000, and
+the average for the vehicle's age if it is missing. The GBMs use the mileage band from 4.
+AXS: Depreciation in the Data prep notebook is back to Sarah's original code. 
+
 7. Defaults: we should remove the gbm_defaults fills for model inputs and leave missing values
    missing. This is because training filled missing numbers with 0 (step 10), not gbm_defaults.
 
@@ -59,17 +75,24 @@ SMM: From a production standpoint, I believe we should keep the gbm defaults. I 
 how we trained it but I would rather provide a default for the model input in production than no default at all.
 AXS: Agreed, can default be zero ? That is what training expects/ 
 
+MeetingDecision: Keep the gbm_defaults fills, not 0.
+AXS: Put back in the Data prep notebook (Sarah's original code). 
+
 8. Owner count: we should take it from "Number Of Titling Transactions" in the VH extract. This is
    because the extract has no "Owner Count", so the notebook sets it to 1 for every VIN today.
 
 SMM: Agreed
 AXS: DONE, Updated in code
 
+MeetingDecision: Agreed. No further change.
+
 9. Bed length: we should drop the decimals (4.6 -> 4). This is because training stored bed length
    as a whole number.
 
 SMM: Agreed
 AXS: DONE, Updated in code
+
+MeetingDecision: Agreed. No further change.
 
 Updates needed in the score calculation notebook.
 10. Missing values: just before encoding, we should fill a missing annual mileage estimate with the
@@ -79,11 +102,17 @@ Updates needed in the score calculation notebook.
 SMM: Agreed. 
 AXS: DONE, Updated in code
 
+MeetingDecision: Keep the annual mileage median fill. The gbm_defaults fills from 7 come first.
+AXS: Updated in code. 0 now only reaches fields with no documented default
+
 We need to update VH EXTRACT with these columns
 11. Add 7 columns: First Lease Date, First Rental Date, First Commercial Use Date, First Fleet
     Date, First Rollback Date, First Corporate Use Date, First CPO Ind. This is because v7 uses
     them and the extract does not have them, so every VIN gets "no date" today.
 AXS: Waiting for actual. I am testing with simualted data, so code should be ok to run by EOD.
+
+MeetingDecision: Request the 7 columns in the VH extract. Test with simulated data until then.
+AXS: Tested with a simulated VH extract built from training data. Looks good. 
 
 
 Question
@@ -96,6 +125,8 @@ is for now.
 
 AXS: No action now
 
+MeetingDecision: Proceed as is. Sarah will raise it with the developers.
+
 Note
 - Michigan: the 4 PIP models (car, suv, truck, van) were trained without Michigan VINs. The
   scoring notebook still scores Michigan VINs for PIP. No change for now.
@@ -103,9 +134,14 @@ Note
 SMM: Agreed. No change for now. 
 AXS: No action now
 
+MeetingDecision: No change for now.
+
 - Requirements doc: it says the depreciation odometer is the raw odometer capped at 200,000.
   Update it to match item 6: the mileage band from item 4, the average for the vehicle's age if
   missing, and no cap.
 
 SMM: See my notes above. 
 AXS: No action now
+
+MeetingDecision: No update needed. The doc already says raw odometer capped at 200,000,
+which matches the decision in 6.

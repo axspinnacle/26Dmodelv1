@@ -20,25 +20,27 @@ Updates in the Data prep notebook
 4. Mileage band: we should take "Estimated Current Odometer" from the VH extract and round it down
    to the nearest 10,000 (e.g. 47,800 -> 40,000). This is because the extract has no "Estimated
    Current Mileage Group", so the notebook sets it to 0 for every VIN today.
-5. Depreciation: we should use the mileage band from 4 as the odometer, use the average for the
+5. Vehicle type: we should remove the step that changes some CARs to SUV. This is because training
+   kept the type as it came in.
+6. Depreciation: we should use the mileage band from 4 as the odometer, use the average for the
    vehicle's age if it is missing, and remove the 200,000 cap. This is because, as we discussed, the pricing GLM,
    which the GBM builds on, used vehicle values made this way.
-6. Owner count: we should take it from "Number Of Titling Transactions" in the VH extract. This is
+7. Defaults: we should remove the gbm_defaults fills for model inputs and leave missing values
+   missing. This is because training filled missing numbers with 0 (step 10), not gbm_defaults.
+8. Owner count: we should take it from "Number Of Titling Transactions" in the VH extract. This is
    because the extract has no "Owner Count", so the notebook sets it to 1 for every VIN today.
-7. Bed length: we should drop the decimals (4.6 -> 4). This is because training stored bed length
+9. Bed length: we should drop the decimals (4.6 -> 4). This is because training stored bed length
    as a whole number.
 
 Updates needed in the score calculation notebook.
-8. Missing values: just before encoding, we should fill a missing annual mileage estimate with the
-   median for that state and vehicle type (we should copy the file from the config Default_values_AME_MAM.csv), then set
-   any number that is still missing to 0. Data prep fills the gbm_defaults fields first, so the 0
-   only reaches fields with no documented default: the VH days-since dates and the mileage band.
-   This is because training filled these values this way.
+10. Missing values: just before encoding, we should fill a missing annual mileage estimate with the
+    median for that state and vehicle type (we should copy the file from the config Default_values_AME_MAM.csv), then set
+    every remaining missing number to 0. This is because training filled missing values this way.
 
 We need to update VH EXTRACT with these columns
-9. Add 7 columns: First Lease Date, First Rental Date, First Commercial Use Date, First Fleet
-   Date, First Rollback Date, First Corporate Use Date, First CPO Ind. This is because v7 uses
-   them and the extract does not have them, so every VIN gets "no date" today.
+11. Add 7 columns: First Lease Date, First Rental Date, First Commercial Use Date, First Fleet
+    Date, First Rollback Date, First Corporate Use Date, First CPO Ind. This is because v7 uses
+    them and the extract does not have them, so every VIN gets "no date" today.
 
 Question
  "Remote Engine Start" is N for every VIN in the VC extract, but 47% of the same VINs were
@@ -48,5 +50,5 @@ Note
 - Michigan: the 4 PIP models (car, suv, truck, van) were trained without Michigan VINs. The
   scoring notebook still scores Michigan VINs for PIP. No change for now.
 - Requirements doc: it says the depreciation odometer is the raw odometer capped at 200,000.
-  Update it to match item 5: the mileage band from item 4, the average for the vehicle's age if
+  Update it to match item 6: the mileage band from item 4, the average for the vehicle's age if
   missing, and no cap.

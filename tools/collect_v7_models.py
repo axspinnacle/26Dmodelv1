@@ -97,7 +97,7 @@ def main():
 
         def add(model, name, data, source):
             archive.writestr(f"output/{model}/{args.version}/{name}", data)
-            manifest.append(f"{model},{name},{len(data)},{sha256(data)},{source}")
+            manifest.append(f'{model},{name},{len(data)},{sha256(data)},"{source}"')
 
         for model in MODELS:
             config_path = ROOT / "config" / model / args.version / "config.yaml"
