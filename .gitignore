@@ -31,3 +31,50 @@ config/car_coll/v1/.DS_Store
 config/car_liab/v1/.DS_Store
 config/templates/.DS_Store
 .DS_Store
+folder_from_sara/20260910_Sample_VINs_depreciation.csv
+folder_from_sara/D Models Requirements Document.docx
+folder_from_sara/Data Dictionary_Shared20261006.xlsx
+folder_from_sara/Dep_Calculator.xlsm
+folder_from_sara/Dep_Model_Default_Odometer (4).csv
+folder_from_sara/Dep_Model_Default_State_by_BSST (4).csv
+folder_from_sara/Dep_Model_geo_pop_density_by_BSST_Zip.csv
+folder_from_sara/Dep_Model_geo_pop_density_default.csv
+folder_from_sara/EVBS Scoring Notebook - Data Prep.ipynb
+folder_from_sara/EVBS Scoring Notebook - Score Calculation.ipynb
+folder_from_sara/EVBS_data_prep_metadata.json
+folder_from_sara/EVBS_scoring_metadata.json
+folder_from_sara/EVBS_scoring_validation.csv
+folder_from_sara/FINAL_value_factors.csv
+folder_from_sara/gbm_defaults.csv
+folder_from_sara/gbm_pred_caps.csv
+folder_from_sara/model_inclusion_table.csv
+folder_from_sara/monotonicity selections.csv
+folder_from_sara/NULL Assignment List.csv
+folder_from_sara/Options Assignment Instructions.docx
+folder_from_sarah/20260910_Sample_VINs_depreciation.csv
+folder_from_sarah/D Models Requirements Document.docx
+folder_from_sarah/Data Dictionary_Shared20261006.xlsx
+folder_from_sarah/Dep_Calculator.xlsm
+folder_from_sarah/Dep_Model_Default_Odometer (4).csv
+folder_from_sarah/Dep_Model_Default_State_by_BSST (4).csv
+folder_from_sarah/Dep_Model_geo_pop_density_by_BSST_Zip.csv
+folder_from_sarah/Dep_Model_geo_pop_density_default.csv
+folder_from_sarah/EVBS Scoring Notebook - Data Prep.ipynb
+folder_from_sarah/EVBS Scoring Notebook - Score Calculation.ipynb
+folder_from_sarah/EVBS_data_prep_metadata.json
+folder_from_sarah/EVBS_scoring_metadata.json
+folder_from_sarah/EVBS_scoring_validation.csv
+folder_from_sarah/FINAL_value_factors.csv
+folder_from_sarah/gbm_defaults.csv
+folder_from_sarah/gbm_pred_caps.csv
+folder_from_sarah/model_inclusion_table.csv
+folder_from_sarah/monotonicity selections.csv
+folder_from_sarah/NULL Assignment List.csv
+folder_from_sarah/Options Assignment Instructions.docx
+folder_from_sarah/out_20260910_Sample_VINs_VC.csv
+folder_from_sarah/out_20260910_Sample_VINs_VH.csv
+folder_from_sarah/score_mapping.csv
+folder_from_sarah/Standard Assignment List.csv
+folder_from_sarah/VC_Data_Dictionary_20260916.csv
+folder_from_sarah/veh_type_factors.csv
+folder_from_sarah/VH_Data_Dictionary_20260916.csv
